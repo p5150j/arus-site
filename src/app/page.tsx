@@ -4,7 +4,9 @@ import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 import Section from '@/components/Section';
 import { getAllPosts, formatDate } from '@/lib/posts';
-import { recentRoles, stats, testimonials } from '@/lib/site-data';
+import { nowLabel, recentRoles, stats, techstarsYear, testimonials, yearsShipping, yearsYouthHackathons } from '@/lib/site-data';
+
+export const revalidate = 86400;
 
 const relationLabel: Record<string, string> = {
   colleague: 'Worked together',
@@ -21,35 +23,38 @@ export default function Home() {
 
       {/* Hero */}
       <section className="mx-auto max-w-site px-5 md:px-10 pt-10 md:pt-16 pb-14 md:pb-20 grid grid-cols-1 md:grid-cols-12 gap-x-6 gap-y-10">
-        <h1 className="md:col-span-8 font-black text-[clamp(64px,19vw,96px)] md:text-[clamp(96px,10.5vw,160px)] leading-[0.86] tracking-[-0.045em] self-end">
+        <h1 className="md:col-span-8 font-black text-[clamp(64px,19vw,96px)] md:text-[clamp(96px,11.5vw,200px)] leading-[0.86] tracking-[-0.045em] self-end">
           Patric<span className="inline-block origin-bottom-left rotate-[8deg] translate-y-[0.01em]">k</span><br />Ortell
         </h1>
 
         {/* Now */}
         <ul className="md:col-span-4 text-[15px] leading-snug self-end">
           <li className="label border-t border-ink pt-2 pb-2 flex justify-between">
-            <span>Now</span><span>September 2026</span>
+            <span>Now</span><span>{nowLabel()}</span>
           </li>
-          <li className="border-b border-ink/40 py-1.5">Architecting the in-house AI platform at myCOI / Illumend.</li>
+          <li className="border-b border-ink/40 py-1.5">CTO at Engage Mobilize / TRACE, moving oilfield operations onto an AI-native platform.</li>
+          <li className="border-b border-ink/40 py-1.5">Building AI for defense: fuel logistics for military bases and supply-chain mapping.</li>
           <li className="border-b border-ink/40 py-1.5">Advising a handful of early-stage AI companies.</li>
-          <li className="border-b border-ink/40 py-1.5">Mentoring at Techstars, fourth year.</li>
+          <li className="border-b border-ink/40 py-1.5">Mentoring at Techstars, {techstarsYear} year.</li>
           <li className="border-b border-ink/40 py-1.5 font-semibold">Taking conversations about senior AI leadership roles and new advisory work.</li>
         </ul>
 
-        <div className="md:col-span-12 grid md:grid-cols-12 gap-x-6 gap-y-5 text-xl md:text-[21px] leading-snug tracking-[-0.01em]">
-          <p className="md:col-span-4">
-            <strong className="font-semibold">I build and lead the engineering teams that ship AI.</strong>{' '}
-            14 years building software. Three exits. Teams scaled from two to 80+. Products from $0 to $50M ARR.
+        <div className="md:col-span-12 grid md:grid-cols-12 gap-x-6 gap-y-6 border-t-2 border-ink pt-6 md:pt-8">
+          <p className="md:col-[3/span_6] lg:col-[3/span_5] text-2xl md:text-[clamp(26px,2.3vw,34px)] leading-[1.15] tracking-[-0.02em]">
+            <strong className="font-bold">I build and lead the engineering teams that ship AI.</strong>{' '}
+            {yearsShipping} years building software. Three exits. Teams scaled from two to 80+. Products from $0 to $50M ARR.
           </p>
-          <p className="md:col-span-4">
-            VP Engineering, CTO, Technical AI Product Manager. Currently architecting
-            enterprise AI infrastructure at myCOI — in-house LLM fine-tuning, GraphRAG,
-            and model serving that never lets data leave the building.
+          <div className="md:col-span-4 md:col-start-9 flex flex-col gap-6">
+          <p className="text-lg md:text-[19px] leading-snug tracking-[-0.01em]">
+            CTO, VP Engineering, Technical AI Product Manager. Now CTO at Engage Mobilize / TRACE,
+            moving a legacy oilfield-operations platform onto an AI-native one, with agents doing
+            real work inside the product.
           </p>
-          <div className="md:col-span-4 flex flex-wrap md:flex-col md:items-start gap-x-7 gap-y-3 text-lg font-semibold md:pl-6 md:border-l md:border-ink">
+          <div className="flex flex-wrap gap-x-6 gap-y-3 text-lg font-semibold">
             <a href="/resume" className="border-b-2 border-ink hover:bg-ink hover:text-yellow transition-colors">Full resume</a>
             <a href="#contact" className="border-b-2 border-ink hover:bg-ink hover:text-yellow transition-colors">Work with me</a>
             <a href="mailto:patrick.ortell@arus.io" className="border-b-2 border-ink hover:bg-ink hover:text-yellow transition-colors">patrick.ortell@arus.io</a>
+          </div>
           </div>
         </div>
       </section>
@@ -75,7 +80,7 @@ export default function Home() {
                   {r.dates}
                 </p>
               </div>
-              <p className="md:col-span-6 text-[17px] leading-snug">{r.body}</p>
+              <p className="md:col-span-7 text-[17px] leading-snug max-w-[70ch]">{r.body}</p>
             </div>
           ))}
           <div className="mt-6">
@@ -105,7 +110,7 @@ export default function Home() {
             <strong className="block font-bold text-2xl leading-tight tracking-[-0.02em] mb-2">Own architecture & infrastructure</strong>
             <span className="text-[17px] leading-snug block">AWS, GCP, Azure, Kubernetes, Terraform. Cloud migrations, SOC2 audits, HIPAA-compliant data pipelines, NFT marketplaces on Flow, decentralized exchanges on Ethereum, Rust protocol work on Substrate.</span>
           </li>
-          <li className="border-t border-ink pt-3 md:col-span-2 md:max-w-[calc(50%-12px)]">
+          <li className="border-t border-ink pt-3 md:col-span-2 md:grid md:grid-cols-2 md:gap-x-6">
             <strong className="block font-bold text-2xl leading-tight tracking-[-0.02em] mb-2">Drive product & roadmap</strong>
             <span className="text-[17px] leading-snug block">Technical Product Manager for Frequency Protocol and SpexAI. PMF validation, roadmap development, sprint planning, technical due diligence. I&apos;ve been CPO and TPM — I know how to write user stories engineers don&apos;t hate.</span>
           </li>
@@ -134,16 +139,14 @@ export default function Home() {
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
-              className={`group grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-1 py-4 ${i > 0 ? 'border-t border-ink' : 'pt-0'}`}
+              className={`group grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-1 py-5 ${i > 0 ? 'border-t border-ink' : 'pt-0'}`}
             >
-              <time className="md:col-span-2 font-mono text-[13px] self-center">
-                {formatDate(post.date)}
-              </time>
-              <span className="md:col-span-6">
+              <span className="md:col-span-7">
+                <time className="block font-mono text-[13px] mb-1.5">{formatDate(post.date)}</time>
                 <span className="block text-xl md:text-[22px] leading-tight tracking-[-0.015em] font-semibold group-hover:underline underline-offset-4">{post.title}</span>
                 <span className="block text-[15px] leading-snug mt-1 opacity-80">{post.description}</span>
               </span>
-              <span className="md:col-span-2 font-mono text-[12px] self-center md:text-right">
+              <span className="md:col-span-3 font-mono text-[12px] md:self-end md:text-right">
                 {(post.tags ?? []).join(' · ')}
               </span>
             </Link>
@@ -173,7 +176,7 @@ export default function Home() {
 
       {/* 06 About */}
       <Section n="06" label="About">
-        <div className="grid md:grid-cols-2 gap-x-6 gap-y-5 text-xl md:text-[21px] leading-snug tracking-[-0.01em]">
+        <div className="md:columns-2 gap-x-6 text-xl md:text-[21px] leading-snug tracking-[-0.01em] [&>p]:mb-5 [&>p]:break-inside-avoid">
           <p>
             I&apos;m Patrick. I&apos;ve been CTO, VP Engineering, CPO, Technical Product Owner.
             Built teams, shipped products, been through three acquisitions.
@@ -183,12 +186,12 @@ export default function Home() {
           <p>
             Before all that, I was an intern at Mozilla. Before that, I was tutoring
             GED prep to homeless teenagers at a drop-in center in Denver. I still
-            mentor at youth hackathons — 9 years now.
+            mentor at youth hackathons — {yearsYouthHackathons} years now.
           </p>
           <p>
             I&apos;m a <a href="https://www.techstars.com/" target="_blank" rel="noopener noreferrer" className="border-b-2 border-ink hover:bg-ink hover:text-yellow transition-colors">Techstars</a> All Star Mentor (three years running). Off the clock I do pro bono AI/ML work for nonprofits at <a href="https://impact.arus.io" target="_blank" rel="noopener noreferrer" className="border-b-2 border-ink hover:bg-ink hover:text-yellow transition-colors">arus impact</a> — Bellingcat, Reporters Without Borders, CyberPeace Institute.
           </p>
-          <p className="font-mono text-[15px] self-end">
+          <p className="font-mono text-[15px]">
             Fort Collins, Colorado. Working remote, like always.
           </p>
         </div>

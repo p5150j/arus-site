@@ -1,4 +1,5 @@
 import { getAllPosts } from '@/lib/posts';
+import { yearsShipping } from '@/lib/site-data';
 
 export async function GET() {
   const posts = getAllPosts();
@@ -9,7 +10,7 @@ export async function GET() {
   <channel>
     <title>Patrick Ortell - Fractional CTO</title>
     <link>${baseUrl}</link>
-    <description>Thoughts on AI, engineering leadership, and building software from a fractional CTO with 14+ years of experience.</description>
+    <description>Thoughts on AI, engineering leadership, and building software from a fractional CTO with ${yearsShipping}+ years of experience.</description>
     <language>en-us</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
     <atom:link href="${baseUrl}/feed.xml" rel="self" type="application/rss+xml"/>

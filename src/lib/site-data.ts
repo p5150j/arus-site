@@ -1,6 +1,28 @@
 // Shared site content. Homepage reads from here; resume page still has its
 // own copy for now (prototype scope) and can be pointed here later.
 
+/** Whole years elapsed since a start month (month is 1-12). */
+export function yearsSince(year: number, month = 1): number {
+  const now = new Date();
+  const years = now.getFullYear() - year;
+  return now.getMonth() + 1 >= month ? years : years - 1;
+}
+
+const ordinals = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth'];
+
+// Start dates the site counts from. Everything below derives from these, so
+// counts roll over on their own (pages revalidate daily).
+export const yearsShipping = yearsSince(2012); // "14 years" in 2026
+export const yearsArus = yearsSince(2010, 2); // arus.io, Feb 2010
+export const yearsCodeForAmerica = yearsSince(2016, 6); // Jun 2016
+export const yearsYouthHackathons = yearsSince(2016, 9); // Sep 2016
+export const techstarsYear = ordinals[yearsSince(2023, 6)] ?? `${yearsSince(2023, 6) + 1}th`; // Jun 2023
+
+/** e.g. "December 2026", for the homepage "Now" block. */
+export function nowLabel(): string {
+  return new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'America/Denver' });
+}
+
 export interface Testimonial {
   quote: string;
   name: string;
@@ -49,7 +71,7 @@ export const stats: Stat[] = [
   { value: '3', label: 'Exits' },
   { value: '$50M', label: 'ARR grown from $0' },
   { value: '80+', label: 'Team peak (from 2)' },
-  { value: '14yr', label: 'Shipping software' },
+  { value: `${yearsShipping}yr`, label: 'Shipping software' },
   { value: '100%', label: 'On-time, 8 quarters' },
   { value: '-85%', label: 'Production incidents' },
   { value: '-70%', label: 'Support cost via LLMs' },
@@ -66,11 +88,18 @@ export interface Role {
 
 export const recentRoles: Role[] = [
   {
+    org: 'Engage Mobilize / TRACE',
+    title: 'Chief Technology Officer',
+    dates: 'Nov 2026 – Present',
+    body:
+      'Leading the move of a legacy oilfield-operations platform onto TRACE, an AI-native one: a new Python API, web console and offline-first driver app, proven against the old system row for row before anything moves. In-app agents that do the customer-success setup work, SCADA tank data driving a rules engine that dispatches and approves loads on its own, and eval-gated AI for ticket review and analytics. Also own the defense fuel-logistics platform for military bases.',
+  },
+  {
     org: 'myCOI / Illumend',
     title: 'AI Infrastructure & Platform Architect (Consultant)',
-    dates: 'Jan 2026 – Present',
+    dates: 'Nov 2025 – Oct 2026',
     body:
-      'Architecting the in-house AI platform for an enterprise insurance-compliance company. LoRA fine-tuning pipelines on open-source foundation models that replicate subject-matter experts across complex policy lines, hybrid GraphRAG over massive corporate repositories, and locally-served models with 100% PII containment — no vendor lock-in, zero external data transmission.',
+      'Architected the in-house AI platform for an enterprise insurance-compliance company. LoRA fine-tuning pipelines on open-source foundation models that replicate subject-matter experts across complex policy lines, hybrid GraphRAG over massive corporate repositories, and locally-served models with 100% PII containment — no vendor lock-in, zero external data transmission.',
   },
   {
     org: 'Project Liberty — Frequency Protocol',

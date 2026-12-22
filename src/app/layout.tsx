@@ -3,14 +3,15 @@ import { GeistSans } from 'geist/font/sans';
 import { GeistMono } from 'geist/font/mono';
 
 import "./globals.css";
+import { yearsShipping } from "@/lib/site-data";
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://arus.io'),
   title: {
-    default: 'Patrick Ortell | AI Infrastructure & Platform Architect',
+    default: 'Patrick Ortell | CTO & AI Platform Leader',
     template: '%s | Patrick Ortell'
   },
-  description: 'AI Infrastructure & Platform Architect at myCOI. In-house LLM fine-tuning, GraphRAG, MLOps, enterprise AI platforms - 14 years shipping, 3 exits. Advising startups through Techstars and beyond.',
+  description: `CTO at Engage Mobilize / TRACE. AI-native platforms, in-product AI agents, legacy modernization, MLOps - ${yearsShipping} years shipping, 3 exits. Advising startups through Techstars and beyond.`,
   keywords: [
     'AI infrastructure architect',
     'LLM fine-tuning',
@@ -29,22 +30,22 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     url: 'https://arus.io',
-    siteName: 'Patrick Ortell - AI Infrastructure & Platform Architect',
-    title: 'Patrick Ortell | AI Infrastructure & Platform Architect',
-    description: 'In-house LLM fine-tuning, GraphRAG, MLOps, enterprise AI platforms - 14 years shipping, 3 exits.',
+    siteName: 'Patrick Ortell - CTO & AI Platform Leader',
+    title: 'Patrick Ortell | CTO & AI Platform Leader',
+    description: `AI-native platforms, in-product AI agents, legacy modernization, MLOps - ${yearsShipping} years shipping, 3 exits.`,
     images: [
       {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Patrick Ortell - AI Infrastructure & Platform Architect',
+        alt: 'Patrick Ortell - CTO & AI Platform Leader',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Patrick Ortell | AI Infrastructure & Platform Architect',
-    description: 'In-house LLM fine-tuning, GraphRAG, MLOps, enterprise AI platforms - 14 years shipping, 3 exits.',
+    title: 'Patrick Ortell | CTO & AI Platform Leader',
+    description: `AI-native platforms, in-product AI agents, legacy modernization, MLOps - ${yearsShipping} years shipping, 3 exits.`,
     images: ['/og-image.png'],
   },
   robots: {
@@ -70,13 +71,13 @@ const jsonLd = {
       '@type': 'Person',
       '@id': 'https://arus.io/#person',
       name: 'Patrick Ortell',
-      jobTitle: 'AI Infrastructure & Platform Architect',
-      worksFor: { '@type': 'Organization', name: 'myCOI' },
+      jobTitle: 'Chief Technology Officer',
+      worksFor: { '@type': 'Organization', name: 'Engage Mobilize' },
       email: 'patrick.ortell@arus.io',
       url: 'https://arus.io',
       sameAs: ['https://linkedin.com/in/patrickortell'],
-      knowsAbout: ['Artificial Intelligence', 'Machine Learning', 'LLM Fine-Tuning', 'LoRA', 'GraphRAG', 'Knowledge Graphs', 'MLOps', 'Cloud Architecture', 'AWS', 'Kubernetes', 'Technical Leadership', 'Startup Advisory'],
-      description: 'AI Infrastructure & Platform Architect with 14+ years of experience, 3 successful exits, and expertise in LLM fine-tuning, GraphRAG, MLOps, and engineering leadership.'
+      knowsAbout: ['Artificial Intelligence', 'Machine Learning', 'LLM Fine-Tuning', 'LoRA', 'GraphRAG', 'Knowledge Graphs', 'MLOps', 'Cloud Architecture', 'AWS', 'Kubernetes', 'Technical Leadership', 'Legacy Modernization', 'AI Agents', 'SCADA', 'Startup Advisory'],
+      description: `CTO and AI platform leader with ${yearsShipping}+ years of experience, 3 successful exits, and expertise in LLM fine-tuning, GraphRAG, MLOps, and engineering leadership.`
     },
     {
       '@type': 'ProfessionalService',

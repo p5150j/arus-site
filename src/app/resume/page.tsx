@@ -3,10 +3,13 @@ import Footer from '@/components/Footer';
 import Contact from '@/components/Contact';
 import Section from '@/components/Section';
 import type { Metadata } from 'next';
+import { yearsArus, yearsCodeForAmerica, yearsShipping, yearsYouthHackathons } from '@/lib/site-data';
+
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
   title: 'Resume',
-  description: 'Patrick Ortell — Engineering leader and AI/ML practitioner with 14+ years shipping production systems. AI Infrastructure & Platform Architect, CTO, VP Engineering. 3 exits.',
+  description: `Patrick Ortell — Engineering leader and AI/ML practitioner with ${yearsShipping}+ years shipping production systems. CTO at Engage Mobilize / TRACE, VP Engineering, AI Platform Architect. 3 exits.`,
 };
 
 export default function ResumePage() {
@@ -16,12 +19,12 @@ export default function ResumePage() {
 
       {/* Hero */}
       <section className="mx-auto max-w-site px-5 md:px-10 pt-10 md:pt-16 pb-10 md:pb-14 grid grid-cols-1 md:grid-cols-12 gap-x-6 gap-y-6">
-        <h1 className="md:col-span-8 font-black text-[clamp(64px,19vw,96px)] md:text-[clamp(96px,10.5vw,160px)] leading-[0.86] tracking-[-0.045em]">
+        <h1 className="md:col-span-8 font-black text-[clamp(64px,19vw,96px)] md:text-[clamp(96px,11.5vw,200px)] leading-[0.86] tracking-[-0.045em]">
           Patric<span className="inline-block origin-bottom-left rotate-[8deg] translate-y-[0.01em]">k</span><br />Ortell
         </h1>
         <div className="md:col-span-4 md:self-end">
           <p className="text-xl leading-snug tracking-[-0.01em] mb-2">
-            AI Infrastructure & Platform Architect | VP Engineering | CTO | AI/ML Leader
+            CTO | VP Engineering | AI Platform & Infrastructure Architect | AI/ML Leader
           </p>
           <p className="font-mono text-[13px] mb-6">
             Fort Collins, CO (Remote-First)
@@ -49,7 +52,7 @@ export default function ResumePage() {
       {/* Summary */}
       <Section n="01" label="Summary">
         <p className="text-xl md:text-2xl leading-snug tracking-[-0.01em] max-w-4xl">
-          Engineering leader and AI/ML practitioner with 14+ years shipping production systems — not demos, not
+          Engineering leader and AI/ML practitioner with {yearsShipping}+ years shipping production systems — not demos, not
           decks, not prototypes. 3 exits. Teams scaled from 2 to 80+. Products from $0 to $50M ARR. I&rsquo;ve been
           CTO, VP Engineering, AI Infrastructure Architect, Technical Product Owner, ML Engineer, and Fractional
           CTO across startups, enterprise AI platforms, and decentralized protocol teams. Off the clock, I do{' '}
@@ -62,10 +65,25 @@ export default function ResumePage() {
       {/* Key Achievements */}
       <Section n="02" label="Key Achievements">
 
-        <div className="space-y-10 max-w-4xl">
+        <div className="space-y-12">
           <div>
             <h3 className="label border-t border-ink pt-2 mb-4">AI/ML & Product</h3>
-            <ul className="space-y-2 text-[16px] leading-snug">
+            <ul className="md:columns-2 gap-x-12 text-[16px] leading-snug [&>li]:mb-3 [&>li]:break-inside-avoid">
+              <li>
+                <strong className="text-ink font-semibold">Legacy to AI-native, with proven parity</strong>
+                <span> — </span>
+                Oilfield-operations platform moved off legacy PHP onto one Python API; the old app runs as a reference oracle and every write is diffed row for row before cutover
+              </li>
+              <li>
+                <strong className="text-ink font-semibold">In-app AI agents for customer success</strong>
+                <span> — </span>
+                An onboarding guide that fills the real setup forms through strict, code-checked tools, replacing staff-built setup
+              </li>
+              <li>
+                <strong className="text-ink font-semibold">SCADA-driven auto-dispatch</strong>
+                <span> — </span>
+                Tank telemetry feeding a rules engine that creates orders, matches loads and auto-approves within tolerance
+              </li>
               <li>
                 <strong className="text-ink font-semibold">In-house SME replication via LoRA</strong>
                 <span> — </span>
@@ -116,7 +134,7 @@ export default function ResumePage() {
 
           <div>
             <h3 className="label border-t border-ink pt-2 mb-4">Outcomes & Delivery</h3>
-            <ul className="space-y-2 text-[16px] leading-snug">
+            <ul className="md:columns-2 gap-x-12 text-[16px] leading-snug [&>li]:mb-3 [&>li]:break-inside-avoid">
               <li>
                 <strong className="text-ink font-semibold">70% support cost reduction</strong>
                 <span> — </span>
@@ -157,7 +175,7 @@ export default function ResumePage() {
 
           <div>
             <h3 className="label border-t border-ink pt-2 mb-4">Leadership & Scale</h3>
-            <ul className="space-y-2 text-[16px] leading-snug">
+            <ul className="md:columns-2 gap-x-12 text-[16px] leading-snug [&>li]:mb-3 [&>li]:break-inside-avoid">
               <li>
                 <strong className="text-ink font-semibold">$0 to $50M ARR</strong>
                 <span> — </span>
@@ -193,7 +211,7 @@ export default function ResumePage() {
 
           <div>
             <h3 className="label border-t border-ink pt-2 mb-4">Open Source & Community</h3>
-            <ul className="space-y-2 text-[16px] leading-snug">
+            <ul className="md:columns-2 gap-x-12 text-[16px] leading-snug [&>li]:mb-3 [&>li]:break-inside-avoid">
               <li>
                 <strong className="text-ink font-semibold">4 OSS projects</strong>
                 <span> — </span>
@@ -212,12 +230,12 @@ export default function ResumePage() {
               <li>
                 <strong className="text-ink font-semibold">Code for America</strong>
                 <span> — </span>
-                FOCO chapter, 9+ years
+                FOCO chapter, {yearsCodeForAmerica}+ years
               </li>
               <li>
                 <strong className="text-ink font-semibold">Youth hackathon mentor</strong>
                 <span> — </span>
-                Poudre School District, 9+ years
+                Poudre School District, {yearsYouthHackathons}+ years
               </li>
             </ul>
           </div>
@@ -227,14 +245,44 @@ export default function ResumePage() {
       {/* Experience */}
       <Section n="03" label="Experience">
 
-        <div className="space-y-12 max-w-4xl">
+        <div className="divide-y divide-ink [&>*]:py-10 [&>*:first-child]:pt-0">
+
+          {/* Engage Mobilize / TRACE */}
+          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+            <div className="md:col-span-3">
+              <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Chief Technology Officer</h3>
+              <p className="font-mono text-[13px] leading-relaxed mt-2">Engage Mobilize / TRACE<br />Nov 2026 – Present<br />Denver, CO (Remote)</p>
+            </div>
+            <div className="md:col-span-7 max-w-[75ch]">
+            <p className="text-lg leading-snug mb-4">
+              CTO for oil and gas field-operations software: e-ticketing, e-invoicing and dispatch for the crude,
+              water and fuel haul. Leading the move from a decade-old PHP platform to TRACE, an AI-native platform
+              on one shared API.
+            </p>
+            <ul className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
+              <li>Leading the migration from ~100k lines of legacy PHP (Laravel + CodeIgniter on SQL Server) to a single Python/FastAPI API for web and mobile — 340+ operations, ~1,200 tests, live on AWS</li>
+              <li>Proved parity before cutover: the legacy app runs as a reference oracle, every write is replayed on both stacks and diffed row for row (168 scenarios, 233 read checks), and invoices match the legacy output byte for byte</li>
+              <li>Automated customer-success onboarding with in-app AI agents: a setup guide that fills the real admin forms through one strict tool per form, plus readers for well, tank, price and vendor files and W-9s, every fill checked by code against the company&apos;s own data</li>
+              <li>Built the SCADA ingest and auto-dispatch rules engine: tank telemetry over REST, MQTT and SFTP feeds rules that create orders, match tank drops to hauled loads and auto-approve within tolerance; the ported legacy jobs matched on 1,564 of 1,564 drops</li>
+              <li>Shipped TRACE AI: a ticket-review agent that sends any failed critical check to a person, document reading, and plain-language questions answered as checked queries and charts — 99–100% on a 140-question eval that gates every prompt and model change</li>
+              <li>Leading an offline-first React Native/Expo driver app to replace the Flutter one: geofenced job phases, Bluetooth meter reads, background GPS, over-the-air updates</li>
+              <li>Own the defense line too: a fuel-logistics platform for military bases (fuel requests, DD-1898 sign-off, Bluetooth fuel meters); scoped AI fuel-demand forecasting on its weekly REPOL reports</li>
+              <li>Building AI-assisted supply-chain mapping for a defense program, end item to raw material, with each AI/ML tool graded on held-out data before it ships</li>
+              <li>Came in as fractional CTO in Sep 2026: audited ~32k commits across 6 production repos and wrote the modernization and AI roadmap</li>
+            </ul>
+            <p className="mt-3 font-mono text-[12px] text-ink/70">Python, FastAPI, SQLAlchemy, SQL Server, Next.js, React Native/Expo, AWS (ECS Fargate, EventBridge, Cognito, Bedrock, S3), Claude, MQTT, SFTP, CDK</p>
+            </div>
+          </div>
 
           {/* myCOI / Illumend */}
-          <div>
-            <h3 className="font-bold text-2xl md:text-3xl leading-[1.05] tracking-[-0.03em] mb-1">AI Infrastructure & Platform Architect (Consultant)</h3>
-            <p className="font-mono text-[13px] mb-4">myCOI / Illumend | Jan 2026 – Present | Remote / Hybrid</p>
-            <p className="text-lg leading-snug mb-4 max-w-[72ch]">
-              Architecting the in-house enterprise AI platform for an insurance-compliance leader — fine-tuning,
+          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+            <div className="md:col-span-3">
+              <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">AI Infrastructure & Platform Architect (Consultant)</h3>
+              <p className="font-mono text-[13px] leading-relaxed mt-2">myCOI / Illumend<br />Nov 2025 – Oct 2026<br />Remote / Hybrid</p>
+            </div>
+            <div className="md:col-span-7 max-w-[75ch]">
+            <p className="text-lg leading-snug mb-4">
+              Architected the in-house enterprise AI platform for an insurance-compliance leader — fine-tuning,
               retrieval, and model-serving infrastructure built to run entirely inside the company&apos;s own boundary.
             </p>
             <ul className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
@@ -244,13 +292,17 @@ export default function ResumePage() {
               <li>Consulted directly with executive management on hardware capacity planning, model-serving strategy, and the enterprise AI roadmap</li>
             </ul>
             <p className="mt-3 font-mono text-[12px] text-ink/70">LoRA/PEFT fine-tuning, open-source LLMs, GraphRAG, knowledge graphs, distributed vector DBs, local model serving, bare-metal GPU infrastructure</p>
+            </div>
           </div>
 
           {/* Techstars */}
-          <div>
-            <h3 className="font-bold text-2xl md:text-3xl leading-[1.05] tracking-[-0.03em] mb-1">Mentor</h3>
-            <p className="font-mono text-[13px] mb-4">Techstars | Jun 2023 – Present | Boulder, CO (Part-Time, Hybrid) | #GiveFirst</p>
-            <p className="text-lg leading-snug mb-4 max-w-[72ch]">
+          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+            <div className="md:col-span-3">
+              <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Mentor</h3>
+              <p className="font-mono text-[13px] leading-relaxed mt-2">Techstars<br />Jun 2023 – Present<br />Boulder, CO (Part-Time, Hybrid)<br />#GiveFirst</p>
+            </div>
+            <div className="md:col-span-7 max-w-[75ch]">
+            <p className="text-lg leading-snug mb-4">
               Pro bono lead mentor for early-stage companies in the Techstars program — providing the full spectrum
               of fractional CTO/CPO advisory as a give-back to the founder community.
             </p>
@@ -262,14 +314,18 @@ export default function ResumePage() {
               <li>Technical hiring support — sourcing, assessment, and onboarding for engineering and ML roles</li>
               <li>Built automated technical and product due diligence pipelines for Techstars — grading program applicants across a structured evaluation matrix</li>
             </ul>
+            </div>
           </div>
 
           {/* arus.io */}
-          <div>
-            <h3 className="font-bold text-2xl md:text-3xl leading-[1.05] tracking-[-0.03em] mb-1">Founder & Technical Advisor</h3>
-            <p className="font-mono text-[13px] mb-4"><a href="https://arus.io" target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">arus.io</a> | Feb 2010 – Present | Colorado (Remote)</p>
-            <p className="text-lg leading-snug mb-4 max-w-[72ch]">
-              Fractional CTO/CPO and technical advisor for early-stage startups. 16 years of engineering, product, and
+          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+            <div className="md:col-span-3">
+              <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Founder & Technical Advisor</h3>
+              <p className="font-mono text-[13px] leading-relaxed mt-2"><a href="https://arus.io" target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">arus.io</a><br />Feb 2010 – Present<br />Colorado (Remote)</p>
+            </div>
+            <div className="md:col-span-7 max-w-[75ch]">
+            <p className="text-lg leading-snug mb-4">
+              Fractional CTO/CPO and technical advisor for early-stage startups. {yearsArus} years of engineering, product, and
               leadership experience distilled into high-impact advisory — a few hours a month, async-first, no chaos.
             </p>
             <ul className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
@@ -281,13 +337,17 @@ export default function ResumePage() {
               <li>Technical hiring — sourcing, assessment, and onboarding for engineering and ML roles</li>
               <li>Founder sanity checks — the honest, low-ego perspective on what to build, what to skip, and what to fix</li>
             </ul>
+            </div>
           </div>
 
           {/* Project Liberty */}
-          <div>
-            <h3 className="font-bold text-2xl md:text-3xl leading-[1.05] tracking-[-0.03em] mb-1">Technical Product Manager</h3>
-            <p className="font-mono text-[13px] mb-4">Project Liberty — Frequency Protocol | Nov 2022 – Nov 2025 | Remote</p>
-            <p className="text-lg leading-snug mb-4 max-w-[72ch]">
+          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+            <div className="md:col-span-3">
+              <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Technical Product Manager</h3>
+              <p className="font-mono text-[13px] leading-relaxed mt-2">Project Liberty — Frequency Protocol<br />Nov 2022 – Nov 2025<br />Remote</p>
+            </div>
+            <div className="md:col-span-7 max-w-[75ch]">
+            <p className="text-lg leading-snug mb-4">
               Technical Product Owner for Frequency, a decentralized social protocol. Led both core protocol delivery
               and AI/ML initiatives focused on data sovereignty, LLM context portability, and privacy-preserving infrastructure.
             </p>
@@ -300,13 +360,17 @@ export default function ResumePage() {
               <li>Reduced mean time to recovery (MTTR) by 60% through Grafana/Prometheus observability framework</li>
             </ul>
             <p className="mt-3 font-mono text-[12px] text-ink/70">Rust, TypeScript, Svelte, AWS, Kubernetes, Terraform, GraphQL, LLMs (GPT, Claude, Phi), cryptographic protocols, on-chain storage</p>
+            </div>
           </div>
 
           {/* SpexAI */}
-          <div>
-            <h3 className="font-bold text-2xl md:text-3xl leading-[1.05] tracking-[-0.03em] mb-1">Machine Learning Engineer & Product Owner</h3>
-            <p className="font-mono text-[13px] mb-4">SpexAI GmbH | Sep 2022 – Mar 2025 | Remote <span className="label ml-1 border-[1.5px] border-ink px-1.5 py-px align-middle">acquired</span></p>
-            <p className="text-lg leading-snug mb-4 max-w-[72ch]">
+          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+            <div className="md:col-span-3">
+              <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Machine Learning Engineer & Product Owner</h3>
+              <p className="font-mono text-[13px] leading-relaxed mt-2">SpexAI GmbH<br />Sep 2022 – Mar 2025<br />Remote <span className="label ml-1 border-[1.5px] border-ink px-1.5 py-px align-middle">acquired</span></p>
+            </div>
+            <div className="md:col-span-7 max-w-[75ch]">
+            <p className="text-lg leading-snug mb-4">
               Technical Product Owner & MLOps Lead for enterprise AI platform serving agricultural customers. Led the full
               AI/ML product portfolio — from computer vision pipelines to LLM-powered copilots — across the entire greenhouse operations stack.
             </p>
@@ -321,13 +385,17 @@ export default function ResumePage() {
               <li>Cut production incidents 85% through MLOps discipline (MLflow, monitoring, CI/CD)</li>
             </ul>
             <p className="mt-3 font-mono text-[12px] text-ink/70">Python, PyTorch, OpenCV, GPT-4, Azure OpenAI, Langchain, NLTK, AWS SageMaker, Kubernetes, Terraform, MLflow, PRIVA, Vector DBs</p>
+            </div>
           </div>
 
           {/* Choi */}
-          <div>
-            <h3 className="font-bold text-2xl md:text-3xl leading-[1.05] tracking-[-0.03em] mb-1">Vice President of Engineering</h3>
-            <p className="font-mono text-[13px] mb-4">Choi Holdings | Sep 2021 – Jun 2022 | Remote</p>
-            <p className="text-lg leading-snug mb-4 max-w-[72ch]">
+          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+            <div className="md:col-span-3">
+              <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Vice President of Engineering</h3>
+              <p className="font-mono text-[13px] leading-relaxed mt-2">Choi Holdings<br />Sep 2021 – Jun 2022<br />Remote</p>
+            </div>
+            <div className="md:col-span-7 max-w-[75ch]">
+            <p className="text-lg leading-snug mb-4">
               Led engineering for an NFT marketplace platform built on the Flow blockchain — from smart contracts to consumer-facing product.
             </p>
             <ul className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
@@ -337,13 +405,17 @@ export default function ResumePage() {
               <li>Partnered with business teams to align engineering priorities with product and business outcomes</li>
             </ul>
             <p className="mt-3 font-mono text-[12px] text-ink/70">Nest.js, TypeScript, React, Flow SDK, Vue.js, Swift, Kotlin, Terraform, AWS, Kubernetes</p>
+            </div>
           </div>
 
           {/* TiLT */}
-          <div>
-            <h3 className="font-bold text-2xl md:text-3xl leading-[1.05] tracking-[-0.03em] mb-1">Chief Technology Officer</h3>
-            <p className="font-mono text-[13px] mb-4">TiLT | Jun 2020 – Mar 2021</p>
-            <p className="text-lg leading-snug mb-4 max-w-[72ch]">
+          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+            <div className="md:col-span-3">
+              <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Chief Technology Officer</h3>
+              <p className="font-mono text-[13px] leading-relaxed mt-2">TiLT<br />Jun 2020 – Mar 2021</p>
+            </div>
+            <div className="md:col-span-7 max-w-[75ch]">
+            <p className="text-lg leading-snug mb-4">
               CTO for an FMLA leave management platform navigating one of the most complex compliance landscapes
               in HR tech — HIPAA, insurance provider integrations, payroll systems, internal HR workflows, and federal government reporting.
             </p>
@@ -353,13 +425,17 @@ export default function ResumePage() {
               <li>Reduced cloud costs 20% by migrating from Heroku to AWS while maintaining HIPAA compliance</li>
             </ul>
             <p className="mt-3 font-mono text-[12px] text-ink/70">Node.js, TypeScript, GraphQL, React, AWS</p>
+            </div>
           </div>
 
           {/* Radar */}
-          <div>
-            <h3 className="font-bold text-2xl md:text-3xl leading-[1.05] tracking-[-0.03em] mb-1">VP of Engineering</h3>
-            <p className="font-mono text-[13px] mb-4">Radar Relay | Apr 2018 – Jun 2020 | Promoted from Senior Engineer &rarr; Director &rarr; VP</p>
-            <p className="text-lg leading-snug mb-4 max-w-[72ch]">
+          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+            <div className="md:col-span-3">
+              <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">VP of Engineering</h3>
+              <p className="font-mono text-[13px] leading-relaxed mt-2">Radar Relay<br />Apr 2018 – Jun 2020<br />Promoted from Senior Engineer &rarr; Director &rarr; VP</p>
+            </div>
+            <div className="md:col-span-7 max-w-[75ch]">
+            <p className="text-lg leading-snug mb-4">
               One of the earliest decentralized exchanges (DEX) on Ethereum — an open order book relayer built on the 0x protocol.
               Wallet-to-wallet, non-custodial trading with no accounts, no deposits, no trading limits.
             </p>
@@ -370,13 +446,17 @@ export default function ResumePage() {
               <li>Collaborated with SEC on compliance frameworks for decentralized asset trading — one of the first teams to operate a DEX within a regulatory compliance model</li>
             </ul>
             <p className="mt-3 font-mono text-[12px] text-ink/70">Node.js, TypeScript, GraphQL, Vue.js, React, Python, Golang, Ethereum, 0x Protocol, Hyperledger, AWS, GCP</p>
+            </div>
           </div>
 
           {/* TurboTenant */}
-          <div>
-            <h3 className="font-bold text-2xl md:text-3xl leading-[1.05] tracking-[-0.03em] mb-1">Chief Technology Officer</h3>
-            <p className="font-mono text-[13px] mb-4">TurboTenant | Oct 2016 – Apr 2018 | Fort Collins, CO</p>
-            <p className="text-lg leading-snug mb-4 max-w-[72ch]">
+          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+            <div className="md:col-span-3">
+              <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Chief Technology Officer</h3>
+              <p className="font-mono text-[13px] leading-relaxed mt-2">TurboTenant<br />Oct 2016 – Apr 2018<br />Fort Collins, CO</p>
+            </div>
+            <div className="md:col-span-7 max-w-[75ch]">
+            <p className="text-lg leading-snug mb-4">
               CTO for a property management SaaS platform for independent landlords — now serving 900K+ landlords nationwide.
               Full rental lifecycle: listing syndication (28+ sites), tenant screening (TransUnion), online applications,
               lease generation, rent collection, and maintenance management.
@@ -387,13 +467,17 @@ export default function ResumePage() {
               <li>Built the core platform infrastructure that still powers the product today</li>
             </ul>
             <p className="mt-3 font-mono text-[12px] text-ink/70">Node.js, React, Ruby, PostgreSQL, AWS</p>
+            </div>
           </div>
 
           {/* CommercialTribe */}
-          <div>
-            <h3 className="font-bold text-2xl md:text-3xl leading-[1.05] tracking-[-0.03em] mb-1">Senior Software Engineer &rarr; Director of R&D</h3>
-            <p className="font-mono text-[13px] mb-4">CommercialTribe | Apr 2015 – Dec 2016 | Denver Metropolitan Area</p>
-            <p className="text-lg leading-snug mb-4 max-w-[72ch]">
+          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+            <div className="md:col-span-3">
+              <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Senior Software Engineer &rarr; Director of R&D</h3>
+              <p className="font-mono text-[13px] leading-relaxed mt-2">CommercialTribe<br />Apr 2015 – Dec 2016<br />Denver Metropolitan Area</p>
+            </div>
+            <div className="md:col-span-7 max-w-[75ch]">
+            <p className="text-lg leading-snug mb-4">
               Director of R&D for a sales enablement and LMS SaaS platform — helping enterprise sales teams shorten ramp
               times and boost quota attainment through video-based practice, coaching, and certification workflows.
             </p>
@@ -404,12 +488,14 @@ export default function ResumePage() {
               <li>Led R&D on video analysis and coaching feedback features</li>
             </ul>
             <p className="mt-3 font-mono text-[12px] text-ink/70">WebRTC, React Native, React, Node.js, AWS</p>
+            </div>
           </div>
 
           {/* Earlier */}
-          <div>
-            <p className="text-[16px] text-ink/80 leading-snug">
-              <strong className="text-ink font-semibold">Earlier:</strong> Software Engineer at Cadence & Cause · Software Developer / Product Owner at Levels Beyond (Reach Engine) · Developer at biemedia <span className="font-mono text-[13px] font-bold">(acquired)</span> · Engineer at Techstars/Pegcog <span className="font-mono text-[13px] font-bold">(acquired)</span> · Intern at Mozilla
+          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-2">
+            <h3 className="md:col-span-3 font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Earlier</h3>
+            <p className="md:col-span-7 text-[16px] text-ink/80 leading-snug">
+              Software Engineer at Cadence & Cause · Software Developer / Product Owner at Levels Beyond (Reach Engine) · Developer at biemedia <span className="font-mono text-[13px] font-bold">(acquired)</span> · Engineer at Techstars/Pegcog <span className="font-mono text-[13px] font-bold">(acquired)</span> · Intern at Mozilla
             </p>
           </div>
 
@@ -418,46 +504,38 @@ export default function ResumePage() {
 
       {/* Technical Skills */}
       <Section n="04" label="Technical Skills">
-        <ul className="space-y-4 text-[17px] leading-snug max-w-4xl">
-          <li>
-            <strong className="text-ink font-semibold">AI/ML & Prompt Engineering</strong>
-            <span> — </span>
-            LLMs, LoRA/PEFT fine-tuning, PyTorch, TensorFlow, OpenCV, Langchain/LangGraph, A2A, NLTK, prompt optimization, hallucination reduction, AI assistant/agent design, RAG architectures, GraphRAG, knowledge graphs, NL2SQL, computer vision, object detection, digital twins, CFD modeling, predictive modeling, MLflow, SageMaker/Bedrock, Azure OpenAI, Vertex, MLOps, model deployment, AI context portability, data sovereignty
+        <ul className="text-[17px] leading-snug divide-y divide-ink/30 [&>li]:py-3 [&>li:first-child]:pt-0">
+          <li className="grid md:grid-cols-10 gap-x-6 gap-y-1">
+            <strong className="md:col-span-3 text-ink font-semibold">AI/ML & Prompt Engineering</strong>
+            <span className="md:col-span-7">LLMs, LoRA/PEFT fine-tuning, PyTorch, TensorFlow, OpenCV, Langchain/LangGraph, A2A, NLTK, prompt optimization, hallucination reduction, AI assistant/agent design, RAG architectures, GraphRAG, knowledge graphs, NL2SQL, computer vision, object detection, digital twins, CFD modeling, predictive modeling, MLflow, SageMaker/Bedrock, Azure OpenAI, Vertex, MLOps, model deployment, AI context portability, data sovereignty</span>
           </li>
-          <li>
-            <strong className="text-ink font-semibold">Product Management</strong>
-            <span> — </span>
-            Product discovery, requirements definition, success metrics, stakeholder management, workflow design, adoption tracking, PMF validation, technical due diligence, Agile/Scrum, sprint planning, roadmap development
+          <li className="grid md:grid-cols-10 gap-x-6 gap-y-1">
+            <strong className="md:col-span-3 text-ink font-semibold">Product Management</strong>
+            <span className="md:col-span-7">Product discovery, requirements definition, success metrics, stakeholder management, workflow design, adoption tracking, PMF validation, technical due diligence, Agile/Scrum, sprint planning, roadmap development</span>
           </li>
-          <li>
-            <strong className="text-ink font-semibold">Languages</strong>
-            <span> — </span>
-            Python, TypeScript/JavaScript, Rust, Golang, Ruby, Scala, Swift, Kotlin
+          <li className="grid md:grid-cols-10 gap-x-6 gap-y-1">
+            <strong className="md:col-span-3 text-ink font-semibold">Languages</strong>
+            <span className="md:col-span-7">Python, TypeScript/JavaScript, Rust, Golang, Ruby, Scala, Swift, Kotlin</span>
           </li>
-          <li>
-            <strong className="text-ink font-semibold">Frontend</strong>
-            <span> — </span>
-            React, Next.js, Svelte, React Native/Expo, Vue.js, AngularJS, D3.js
+          <li className="grid md:grid-cols-10 gap-x-6 gap-y-1">
+            <strong className="md:col-span-3 text-ink font-semibold">Frontend</strong>
+            <span className="md:col-span-7">React, Next.js, Svelte, React Native/Expo, Vue.js, AngularJS, D3.js</span>
           </li>
-          <li>
-            <strong className="text-ink font-semibold">Backend</strong>
-            <span> — </span>
-            Node.js, Nest.js, GraphQL, REST APIs, PostgreSQL, MongoDB, Elasticsearch, Redis, Vector DBs, data pipelines, WebRTC, real-time streaming
+          <li className="grid md:grid-cols-10 gap-x-6 gap-y-1">
+            <strong className="md:col-span-3 text-ink font-semibold">Backend</strong>
+            <span className="md:col-span-7">Node.js, Nest.js, GraphQL, REST APIs, PostgreSQL, MongoDB, Elasticsearch, Redis, Vector DBs, data pipelines, WebRTC, real-time streaming</span>
           </li>
-          <li>
-            <strong className="text-ink font-semibold">Infrastructure & DevOps</strong>
-            <span> — </span>
-            AWS (SageMaker, Bedrock, Lambda, ECS/EKS, S3, RDS, DynamoDB, CloudFront, Route53, IAM, CloudWatch), GCP (Vertex AI, BigQuery, Cloud Run, GKE), Microsoft Azure, Kubernetes, Helm, Terraform, Docker, CI/CD, SOC2 compliance, Grafana, Prometheus
+          <li className="grid md:grid-cols-10 gap-x-6 gap-y-1">
+            <strong className="md:col-span-3 text-ink font-semibold">Infrastructure & DevOps</strong>
+            <span className="md:col-span-7">AWS (SageMaker, Bedrock, Lambda, ECS/EKS, S3, RDS, DynamoDB, CloudFront, Route53, IAM, CloudWatch), GCP (Vertex AI, BigQuery, Cloud Run, GKE), Microsoft Azure, Kubernetes, Helm, Terraform, Docker, CI/CD, SOC2 compliance, Grafana, Prometheus</span>
           </li>
-          <li>
-            <strong className="text-ink font-semibold">Blockchain</strong>
-            <span> — </span>
-            Ethereum, Hyperledger, Substrate/Rust protocols, SEC-compliant trading systems, cryptographic protocols, on-chain data storage, decentralized identity
+          <li className="grid md:grid-cols-10 gap-x-6 gap-y-1">
+            <strong className="md:col-span-3 text-ink font-semibold">Blockchain</strong>
+            <span className="md:col-span-7">Ethereum, Hyperledger, Substrate/Rust protocols, SEC-compliant trading systems, cryptographic protocols, on-chain data storage, decentralized identity</span>
           </li>
-          <li>
-            <strong className="text-ink font-semibold">Leadership</strong>
-            <span> — </span>
-            IC &rarr; Director &rarr; VP &rarr; CTO progression; teams scaled from 2 to 80+; up to 18 direct reports; 95% team satisfaction; high-trust remote-first and async engineering cultures; full-cycle technical recruiting; 3 successful exits; $0 to $50M ARR
+          <li className="grid md:grid-cols-10 gap-x-6 gap-y-1">
+            <strong className="md:col-span-3 text-ink font-semibold">Leadership</strong>
+            <span className="md:col-span-7">IC &rarr; Director &rarr; VP &rarr; CTO progression; teams scaled from 2 to 80+; up to 18 direct reports; 95% team satisfaction; high-trust remote-first and async engineering cultures; full-cycle technical recruiting; 3 successful exits; $0 to $50M ARR</span>
           </li>
         </ul>
       </Section>
@@ -465,13 +543,13 @@ export default function ResumePage() {
       {/* Open Source & Nonprofit Impact */}
       <Section n="05" label="Open Source & Nonprofit Impact">
 
-        <div className="space-y-10 max-w-4xl">
-          <div>
-            <p className="text-xl leading-snug mb-8 max-w-4xl">
+        <p className="text-xl md:text-2xl leading-snug tracking-[-0.01em] mb-10 max-w-[60ch]">
               <a href="https://impact.arus.io" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">arus impact</a>
               <span> — </span>
               AI/ML infrastructure for nonprofits doing real impact work. Data pipelines, ML tools, and integration middleware — scoped for mission, not margin. 501(c)(3) focused, pro bono.
-            </p>
+        </p>
+        <div className="grid md:grid-cols-2 gap-x-12 gap-y-12">
+          <div>
 
             <h3 className="label border-t border-ink pt-2 mb-4">Featured Projects</h3>
             <ul className="space-y-3 text-[17px] leading-snug">
@@ -558,8 +636,8 @@ export default function ResumePage() {
 
       {/* Certifications */}
       <Section n="07" label="Certifications & Licenses">
-        <div className="max-w-3xl">
-          <div className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
+        <div>
+          <div className="grid md:grid-cols-2 gap-x-12 gap-y-2 text-[17px] leading-snug">
             <div className="flex justify-between items-baseline gap-4 border-b border-ink/30 pb-2">
               <span>AWS Data Analytics</span>
               <span className="font-mono text-[12px] whitespace-nowrap">AWS · Feb 2020</span>
@@ -626,12 +704,12 @@ export default function ResumePage() {
           <li>
             <strong className="text-ink font-semibold">Code for America</strong>
             <span> — </span>
-            FOCO Chapter (Jun 2016 – Present, 9+ years) — Using technology to solve everyday challenges for nonprofits, schools, government, and grassroots organizations in Fort Collins
+            FOCO Chapter (Jun 2016 – Present, {yearsCodeForAmerica}+ years) — Using technology to solve everyday challenges for nonprofits, schools, government, and grassroots organizations in Fort Collins
           </li>
           <li>
             <strong className="text-ink font-semibold">Youth Hackathon Mentor</strong>
             <span> — </span>
-            Poudre School District (Sep 2016 – Present, 9+ years) — Mentoring students building apps for mental health, nutrition, and physical activity
+            Poudre School District (Sep 2016 – Present, {yearsYouthHackathons}+ years) — Mentoring students building apps for mental health, nutrition, and physical activity
           </li>
           <li>
             <strong className="text-ink font-semibold">Mentor</strong>

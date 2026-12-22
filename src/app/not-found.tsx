@@ -7,7 +7,7 @@ export default function NotFound() {
     <main className="bg-yellow text-ink min-h-screen flex flex-col">
       <Header />
       <section className="mx-auto max-w-site w-full px-5 md:px-10 pt-10 md:pt-16 pb-20 grid grid-cols-1 md:grid-cols-12 gap-x-6 gap-y-8 flex-1">
-        <h1 className="md:col-span-8 font-black text-[clamp(64px,19vw,96px)] md:text-[clamp(96px,10.5vw,160px)] leading-[0.86] tracking-[-0.045em] self-end">
+        <h1 className="md:col-span-8 font-black text-[clamp(64px,19vw,96px)] md:text-[clamp(96px,11.5vw,200px)] leading-[0.86] tracking-[-0.045em] self-end">
           40<span className="inline-block origin-bottom-left rotate-[8deg]">4</span>
         </h1>
         <div className="md:col-span-4 self-end text-xl leading-snug tracking-[-0.01em]">
