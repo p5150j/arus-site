@@ -20,7 +20,7 @@ type Kind = 'role' | 'now' | 'exit' | 'side';
 type Data = { range?: string; title: string; org?: string; kind: Kind; anchor?: string };
 
 const ROLES: (Data & { id: string; exit?: string })[] = [
-  { id: 'earlier', range: 'Before 2015', title: 'Engineer → Product Owner', org: 'Mozilla · Levels Beyond · more', kind: 'role', anchor: 'exp-earlier', exit: '2× EXIT · biemedia, Pegcog' },
+  { id: 'earlier', range: 'Before 2015', title: 'Engineer → Product Owner', org: 'Mozilla · Levels Beyond · more', kind: 'role', anchor: 'exp-earlier', exit: 'EXIT · Pegcog' },
   { id: 'ct', range: '2015 – 2016', title: 'Sr Engineer → Dir. R&D', org: 'CommercialTribe', kind: 'role', anchor: 'exp-commercialtribe' },
   { id: 'tt', range: '2016 – 2018', title: 'CTO', org: 'TurboTenant', kind: 'role', anchor: 'exp-turbotenant' },
   { id: 'radar', range: '2018 – 2020', title: 'Sr Eng → Director → VP', org: 'Radar Relay', kind: 'role', anchor: 'exp-radar', exit: 'EXIT · acquired' },

@@ -501,7 +501,7 @@ export default function ResumePage() {
           <div id="exp-earlier" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-2">
             <h3 className="md:col-span-3 font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Earlier</h3>
             <p className="md:col-span-7 text-[16px] text-ink/80 leading-snug">
-              Software Engineer at Cadence & Cause · Software Developer / Product Owner at Levels Beyond (Reach Engine) · Developer at biemedia <span className="font-mono text-[13px] font-bold">(acquired)</span> · Engineer at Techstars/Pegcog <span className="font-mono text-[13px] font-bold">(acquired)</span> · Intern at Mozilla
+              Software Engineer at Cadence & Cause · Software Developer / Product Owner at Levels Beyond (Reach Engine) · Developer at biemedia · Engineer at Techstars/Pegcog <span className="font-mono text-[13px] font-bold">(acquired)</span> · Intern at Mozilla
             </p>
           </div>
 
