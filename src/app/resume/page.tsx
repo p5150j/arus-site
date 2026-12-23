@@ -262,20 +262,16 @@ export default function ResumePage() {
             </div>
             <div className="md:col-span-7 max-w-[75ch]">
             <p className="text-lg leading-snug mb-4">
-              CTO for oil and gas field-operations software: e-ticketing, e-invoicing and dispatch for the crude,
-              water and fuel haul. Leading the move from a decade-old PHP platform to TRACE, an AI-native platform
-              on one shared API.
+              CTO for the software that runs oil and gas field logistics: dispatch, e-ticketing and invoicing for
+              the crude, water and fuel haul. Building TRACE, an AI-native platform where agents do real work
+              across the whole chain, from the tank to the invoice.
             </p>
             <ul className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
-              <li>Leading the migration from ~100k lines of legacy PHP (Laravel + CodeIgniter on SQL Server) to a single Python/FastAPI API for web and mobile — 340+ operations, ~1,200 tests, live on AWS</li>
-              <li>Proved parity before cutover: the legacy app runs as a reference oracle, every write is replayed on both stacks and diffed row for row (168 scenarios, 233 read checks), and invoices match the legacy output byte for byte</li>
-              <li>Automated customer-success onboarding with in-app AI agents: a setup guide that fills the real admin forms through one strict tool per form, plus readers for well, tank, price and vendor files and W-9s, every fill checked by code against the company&apos;s own data</li>
-              <li>Built the SCADA ingest and auto-dispatch rules engine: tank telemetry over REST, MQTT and SFTP feeds rules that create orders, match tank drops to hauled loads and auto-approve within tolerance; the ported legacy jobs matched on 1,564 of 1,564 drops</li>
-              <li>Shipped TRACE AI: a ticket-review agent that sends any failed critical check to a person, document reading, and plain-language questions answered as checked queries and charts — 99–100% on a 140-question eval that gates every prompt and model change</li>
-              <li>Leading an offline-first React Native/Expo driver app to replace the Flutter one: geofenced job phases, Bluetooth meter reads, background GPS, over-the-air updates</li>
-              <li>Own the defense line too: a fuel-logistics platform for military bases (fuel requests, DD-1898 sign-off, Bluetooth fuel meters); scoped AI fuel-demand forecasting on its weekly REPOL reports</li>
-              <li>Building AI-assisted supply-chain mapping for a defense program, end item to raw material, with each AI/ML tool graded on held-out data before it ships</li>
-              <li>Came in as fractional CTO in Sep 2026: audited ~32k commits across 6 production repos and wrote the modernization and AI roadmap</li>
+              <li>Shipped TRACE AI: an agent that reviews every ticket and sends any failed critical check to a person, reads field documents, and answers plain-language questions as checked queries and charts. A 140-question eval (99–100%) gates every prompt and model change</li>
+              <li>Closed the loop from SCADA to dispatch: tank telemetry over REST, MQTT and SFTP feeds a rules engine that creates haul orders, matches tank drops to loads and auto-approves within tolerance (1,564 of 1,564 drops matched)</li>
+              <li>Replaced manual customer onboarding with in-app agents that fill the real admin forms and read well, tank, price and vendor files and W-9s, every fill checked by code against the company&apos;s own data</li>
+              <li>Taking the platform into defense: fuel logistics for military bases with AI demand forecasting in scope, and AI-assisted supply-chain mapping where every model is graded on held-out data before it ships</li>
+              <li>Moving a decade-old PHP platform onto one AI-ready API for web and mobile, with parity proven row for row and invoices matching byte for byte</li>
             </ul>
             <p className="mt-3 font-mono text-[12px] text-ink/70">Python, FastAPI, SQLAlchemy, SQL Server, Next.js, React Native/Expo, AWS (ECS Fargate, EventBridge, Cognito, Bedrock, S3), Claude, MQTT, SFTP, CDK</p>
             </div>
