@@ -4,6 +4,7 @@ import { GeistMono } from 'geist/font/mono';
 
 import "./globals.css";
 import { yearsShipping } from "@/lib/site-data";
+import ScopeCursor from "@/components/ScopeCursor";
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://arus.io'),
@@ -107,6 +108,7 @@ export default function RootLayout({
       </head>
       <body className="font-sans antialiased">
         {children}
+        <ScopeCursor />
       </body>
     </html>
   );
