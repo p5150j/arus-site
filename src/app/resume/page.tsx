@@ -63,8 +63,14 @@ export default function ResumePage() {
         </p>
       </Section>
 
+      {/* Career pipeline */}
+      <Section n="02" label="Career Pipeline">
+        <p className="label mb-4">Oldest to newest · click a node to jump to it</p>
+        <CareerFlow />
+      </Section>
+
       {/* Key Achievements */}
-      <Section n="02" label="Key Achievements">
+      <Section n="03" label="Key Achievements">
 
         <div className="space-y-12">
           <div>
@@ -244,12 +250,7 @@ export default function ResumePage() {
       </Section>
 
       {/* Experience */}
-      <Section n="03" label="Experience">
-
-        <div className="mb-12 md:mb-16 border-b-2 border-ink pb-10">
-          <p className="label mb-4">The pipeline · oldest to newest · click a node to jump to it</p>
-          <CareerFlow />
-        </div>
+      <Section n="04" label="Experience">
 
         <div className="divide-y divide-ink [&>*]:py-10 [&>*:first-child]:pt-0">
 
@@ -509,7 +510,7 @@ export default function ResumePage() {
       </Section>
 
       {/* Technical Skills */}
-      <Section n="04" label="Technical Skills">
+      <Section n="05" label="Technical Skills">
         <ul className="text-[17px] leading-snug divide-y divide-ink/30 [&>li]:py-3 [&>li:first-child]:pt-0">
           <li className="grid md:grid-cols-10 gap-x-6 gap-y-1">
             <strong className="md:col-span-3 text-ink font-semibold">AI/ML & Prompt Engineering</strong>
@@ -547,7 +548,7 @@ export default function ResumePage() {
       </Section>
 
       {/* Open Source & Nonprofit Impact */}
-      <Section n="05" label="Open Source & Nonprofit Impact">
+      <Section n="06" label="Open Source & Nonprofit Impact">
 
         <p className="text-xl md:text-2xl leading-snug tracking-[-0.01em] mb-10 max-w-[60ch]">
               <a href="https://impact.arus.io" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">arus impact</a>
@@ -622,7 +623,7 @@ export default function ResumePage() {
       </Section>
 
       {/* Education */}
-      <Section n="06" label="Education">
+      <Section n="07" label="Education">
         <div className="max-w-4xl space-y-3">
           <p className="text-xl leading-snug">
             <strong className="text-ink font-semibold">Metropolitan State University of Denver</strong>
@@ -641,7 +642,7 @@ export default function ResumePage() {
       </Section>
 
       {/* Certifications */}
-      <Section n="07" label="Certifications & Licenses">
+      <Section n="08" label="Certifications & Licenses">
         <div>
           <div className="grid md:grid-cols-2 gap-x-12 gap-y-2 text-[17px] leading-snug">
             <div className="flex justify-between items-baseline gap-4 border-b border-ink/30 pb-2">
@@ -689,7 +690,7 @@ export default function ResumePage() {
       </Section>
 
       {/* Honors & Awards */}
-      <Section n="08" label="Honors & Awards">
+      <Section n="09" label="Honors & Awards">
         <ul className="space-y-3 text-[17px] leading-snug max-w-4xl divide-y divide-ink/30 [&>li]:pt-3 [&>li:first-child]:pt-0">
           <li>
             <strong className="text-ink font-semibold">Techstars All Star Mentor</strong>
@@ -705,7 +706,7 @@ export default function ResumePage() {
       </Section>
 
       {/* Volunteering & Community */}
-      <Section n="09" label="Volunteering & Community">
+      <Section n="10" label="Volunteering & Community">
         <ul className="space-y-3 text-[17px] leading-snug max-w-4xl divide-y divide-ink/30 [&>li]:pt-3 [&>li:first-child]:pt-0">
           <li>
             <strong className="text-ink font-semibold">Code for America</strong>
@@ -726,7 +727,7 @@ export default function ResumePage() {
       </Section>
 
       {/* Recommendations */}
-      <Section n="10" label="What people say">
+      <Section n="11" label="What people say">
 
         <div className="grid md:grid-cols-2 gap-x-12 gap-y-10">
           <blockquote className="border-t border-ink pt-3 space-y-3">
