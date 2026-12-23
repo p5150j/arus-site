@@ -185,7 +185,7 @@ export default function ResumePage() {
               <li>
                 <strong className="text-ink font-semibold">3 successful exits</strong>
                 <span> — </span>
-                SpexAI, biemedia, Pegcog/Techstars
+                SpexAI, Radar Relay, Pegcog/Techstars
               </li>
               <li>
                 <strong className="text-ink font-semibold">Teams scaled from 2 to 80+</strong>
