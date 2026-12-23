@@ -10,7 +10,7 @@ export const revalidate = 86400;
 
 export const metadata: Metadata = {
   title: 'Resume',
-  description: `Patrick Ortell — Engineering leader and AI/ML practitioner with ${yearsShipping}+ years shipping production systems. CTO at Engage Mobilize / TRACE, VP Engineering, AI Platform Architect. 3 exits.`,
+  description: `Patrick Ortell: engineering leader and AI/ML practitioner with ${yearsShipping}+ years shipping production systems. CTO at Engage Mobilize / TRACE, VP Engineering, AI Platform Architect. 3 exits.`,
 };
 
 export default function ResumePage() {
@@ -53,7 +53,7 @@ export default function ResumePage() {
       {/* Summary */}
       <Section n="01" label="Summary">
         <p className="text-xl md:text-2xl leading-snug tracking-[-0.01em] max-w-4xl">
-          Engineering leader and AI/ML practitioner with {yearsShipping}+ years shipping production systems — not demos, not
+          Engineering leader and AI/ML practitioner with {yearsShipping}+ years shipping production systems. Not demos, not
           decks, not prototypes. 3 exits. Teams scaled from 2 to 80+. Products from $0 to $50M ARR. I&rsquo;ve been
           CTO, VP Engineering, AI Infrastructure Architect, Technical Product Owner, ML Engineer, and Fractional
           CTO across startups, enterprise AI platforms, and decentralized protocol teams. Off the clock, I do{' '}
@@ -78,62 +78,62 @@ export default function ResumePage() {
             <ul className="md:columns-2 gap-x-12 text-[16px] leading-snug [&>li]:mb-3 [&>li]:break-inside-avoid">
               <li>
                 <strong className="text-ink font-semibold">Legacy to AI-native, with proven parity</strong>
-                <span> — </span>
+                <span>: </span>
                 Oilfield-operations platform moved off legacy PHP onto one Python API; the old app runs as a reference oracle and every write is diffed row for row before cutover
               </li>
               <li>
                 <strong className="text-ink font-semibold">In-app AI agents for customer success</strong>
-                <span> — </span>
+                <span>: </span>
                 An onboarding guide that fills the real setup forms through strict, code-checked tools, replacing staff-built setup
               </li>
               <li>
                 <strong className="text-ink font-semibold">SCADA-driven auto-dispatch</strong>
-                <span> — </span>
+                <span>: </span>
                 Tank telemetry feeding a rules engine that creates orders, matches loads and auto-approves within tolerance
               </li>
               <li>
                 <strong className="text-ink font-semibold">In-house SME replication via LoRA</strong>
-                <span> — </span>
+                <span>: </span>
                 Fine-tuning pipelines on open-source foundation models replicating subject-matter experts across complex insurance policy lines, zero vendor lock-in
               </li>
               <li>
                 <strong className="text-ink font-semibold">Enterprise GraphRAG</strong>
-                <span> — </span>
+                <span>: </span>
                 High-throughput hybrid knowledge-graph + RAG architecture with distributed vector storage, indexing massive corporate repositories with high retrieval accuracy
               </li>
               <li>
                 <strong className="text-ink font-semibold">First agentic AI assistant in AgTech</strong>
-                <span> — </span>
+                <span>: </span>
                 A full year ahead of any competitor; designed prompts, reduced hallucinations, iterated on adoption data
               </li>
               <li>
                 <strong className="text-ink font-semibold">Custom PyTorch + OpenCV pipeline</strong>
-                <span> — </span>
+                <span>: </span>
                 Spectral imaging cameras analyzing plant health (mold, disease, transpiration rates)
               </li>
               <li>
                 <strong className="text-ink font-semibold">RAG system</strong>
-                <span> — </span>
+                <span>: </span>
                 Ingesting 2,000+ academic studies, deployed as a daily copilot for greenhouse growers via Azure GPT
               </li>
               <li>
                 <strong className="text-ink font-semibold">Langchain agents</strong>
-                <span> — </span>
+                <span>: </span>
                 OSS + closed LLMs + NLTK converting natural language into cross-domain database queries
               </li>
               <li>
                 <strong className="text-ink font-semibold">Predictive models + digital twins</strong>
-                <span> — </span>
+                <span>: </span>
                 Integrated with PRIVA environmental controls and CFD models for real-time greenhouse optimization
               </li>
               <li>
                 <strong className="text-ink font-semibold">On-chain LLM context portability</strong>
-                <span> — </span>
+                <span>: </span>
                 Vendor-agnostic AI conversations stored cryptographically on the Frequency blockchain
               </li>
               <li>
                 <strong className="text-ink font-semibold">Rust-based PII security nodes</strong>
-                <span> — </span>
+                <span>: </span>
                 Daemon processes giving users real-time control over unauthorized data transmission to brokers
               </li>
             </ul>
@@ -144,37 +144,37 @@ export default function ResumePage() {
             <ul className="md:columns-2 gap-x-12 text-[16px] leading-snug [&>li]:mb-3 [&>li]:break-inside-avoid">
               <li>
                 <strong className="text-ink font-semibold">70% support cost reduction</strong>
-                <span> — </span>
+                <span>: </span>
                 Via LLM-powered automation (GPT-4, Langchain)
               </li>
               <li>
                 <strong className="text-ink font-semibold">85% fewer production incidents</strong>
-                <span> — </span>
+                <span>: </span>
                 Through MLOps discipline (MLflow, CI/CD, observability)
               </li>
               <li>
                 <strong className="text-ink font-semibold">30% ML model performance improvement</strong>
-                <span> — </span>
+                <span>: </span>
                 Via pipeline optimization and training iteration
               </li>
               <li>
                 <strong className="text-ink font-semibold">100% on-time delivery</strong>
-                <span> — </span>
+                <span>: </span>
                 8 consecutive quarters directing an 11-person distributed team
               </li>
               <li>
                 <strong className="text-ink font-semibold">60% MTTR reduction</strong>
-                <span> — </span>
+                <span>: </span>
                 Via Grafana/Prometheus observability framework
               </li>
               <li>
                 <strong className="text-ink font-semibold">25% operational efficiency improvement</strong>
-                <span> — </span>
+                <span>: </span>
                 Through technology introduction
               </li>
               <li>
                 <strong className="text-ink font-semibold">20% cloud cost reduction</strong>
-                <span> — </span>
+                <span>: </span>
                 Via infrastructure migration
               </li>
             </ul>
@@ -185,32 +185,32 @@ export default function ResumePage() {
             <ul className="md:columns-2 gap-x-12 text-[16px] leading-snug [&>li]:mb-3 [&>li]:break-inside-avoid">
               <li>
                 <strong className="text-ink font-semibold">$0 to $50M ARR</strong>
-                <span> — </span>
+                <span>: </span>
                 Grew engineering org from senior IC to VP level
               </li>
               <li>
                 <strong className="text-ink font-semibold">3 successful exits</strong>
-                <span> — </span>
+                <span>: </span>
                 SpexAI, Radar Relay, Pegcog/Techstars
               </li>
               <li>
                 <strong className="text-ink font-semibold">Teams scaled from 2 to 80+</strong>
-                <span> — </span>
+                <span>: </span>
                 Across CTO, VP Engineering, and Technical Product Owner roles
               </li>
               <li>
                 <strong className="text-ink font-semibold">IC &rarr; Director &rarr; VP &rarr; CTO</strong>
-                <span> — </span>
+                <span>: </span>
                 Progressive leadership across multiple companies
               </li>
               <li>
                 <strong className="text-ink font-semibold">95% team satisfaction</strong>
-                <span> — </span>
+                <span>: </span>
                 In weekly 1:1s; built high-trust remote-first engineering cultures
               </li>
               <li>
                 <strong className="text-ink font-semibold">Automated technical + product due diligence pipelines</strong>
-                <span> — </span>
+                <span>: </span>
                 For Techstars applicant evaluation
               </li>
             </ul>
@@ -221,27 +221,27 @@ export default function ResumePage() {
             <ul className="md:columns-2 gap-x-12 text-[16px] leading-snug [&>li]:mb-3 [&>li]:break-inside-avoid">
               <li>
                 <strong className="text-ink font-semibold">4 OSS projects</strong>
-                <span> — </span>
+                <span>: </span>
                 Synthetic user research (Bureau of Synthetic Affairs), expert duplication via LoRA (Xerox Project), multi-agent PRD validation (PRD Executioner), ML-powered social network (Narwal)
               </li>
               <li>
                 <strong className="text-ink font-semibold">11 nonprofit AI/ML infrastructure projects</strong>
-                <span> — </span>
-                Via <a href="https://impact.arus.io" target="_blank" rel="noopener noreferrer" className="underline underline-offset-[3px] decoration-1 hover:decoration-2">arus impact</a> — OSINT for Bellingcat, press freedom intelligence for RSF, humanitarian early warning systems
+                <span>: </span>
+                Via <a href="https://impact.arus.io" target="_blank" rel="noopener noreferrer" className="underline underline-offset-[3px] decoration-1 hover:decoration-2">arus impact</a>: OSINT for Bellingcat, press freedom intelligence for RSF, humanitarian early warning systems
               </li>
               <li>
                 <strong className="text-ink font-semibold">Techstars All Star Mentor</strong>
-                <span> — </span>
+                <span>: </span>
                 3 consecutive years
               </li>
               <li>
                 <strong className="text-ink font-semibold">Code for America</strong>
-                <span> — </span>
+                <span>: </span>
                 FOCO chapter, {yearsCodeForAmerica}+ years
               </li>
               <li>
                 <strong className="text-ink font-semibold">Youth hackathon mentor</strong>
-                <span> — </span>
+                <span>: </span>
                 Poudre School District, {yearsYouthHackathons}+ years
               </li>
             </ul>
@@ -285,13 +285,13 @@ export default function ResumePage() {
             </div>
             <div className="md:col-span-7 max-w-[75ch]">
             <p className="text-lg leading-snug mb-4">
-              Architected the in-house enterprise AI platform for an insurance-compliance leader — fine-tuning,
+              Architected the in-house enterprise AI platform for an insurance-compliance leader: fine-tuning,
               retrieval, and model-serving infrastructure built to run entirely inside the company&apos;s own boundary.
             </p>
             <ul className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
-              <li>Architected and deployed in-house LoRA fine-tuning pipelines on open-source foundation models — replicating subject-matter experts across complex insurance policy lines without third-party vendor lock-in</li>
-              <li>Designed a high-throughput hybrid GraphRAG (knowledge graph + RAG) architecture paired with distributed vector databases — processing and indexing massive corporate repositories with high retrieval accuracy</li>
-              <li>Implemented strict localized data boundaries and local model-serving pipelines — 100% PII containment and zero external data transmission, in compliance with regulatory standards</li>
+              <li>Architected and deployed in-house LoRA fine-tuning pipelines on open-source foundation models, replicating subject-matter experts across complex insurance policy lines without third-party vendor lock-in</li>
+              <li>Designed a high-throughput hybrid GraphRAG (knowledge graph + RAG) architecture paired with distributed vector databases, processing and indexing massive corporate repositories with high retrieval accuracy</li>
+              <li>Implemented strict localized data boundaries and local model-serving pipelines: 100% PII containment and zero external data transmission, in compliance with regulatory standards</li>
               <li>Consulted directly with executive management on hardware capacity planning, model-serving strategy, and the enterprise AI roadmap</li>
             </ul>
             <p className="mt-3 font-mono text-[12px] text-ink/70">LoRA/PEFT fine-tuning, open-source LLMs, GraphRAG, knowledge graphs, distributed vector DBs, local model serving, bare-metal GPU infrastructure</p>
@@ -306,7 +306,7 @@ export default function ResumePage() {
             </div>
             <div className="md:col-span-7 max-w-[75ch]">
             <p className="text-lg leading-snug mb-4">
-              Pro bono lead mentor for early-stage companies in the Techstars program — providing the full spectrum
+              Pro bono lead mentor for early-stage companies in the Techstars program, providing the full spectrum
               of fractional CTO/CPO advisory as a give-back to the founder community.
             </p>
             <ul className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
@@ -314,8 +314,8 @@ export default function ResumePage() {
               <li>Hands-on guidance on LLM integration, prompt engineering, RAG architectures, and ML infrastructure design</li>
               <li>Product-market fit validation, product discovery, and roadmap prioritization</li>
               <li>Compliance guidance including SOC2, DevOps best practices, and technical due diligence prep</li>
-              <li>Technical hiring support — sourcing, assessment, and onboarding for engineering and ML roles</li>
-              <li>Built automated technical and product due diligence pipelines for Techstars — grading program applicants across a structured evaluation matrix</li>
+              <li>Technical hiring support: sourcing, assessment, and onboarding for engineering and ML roles</li>
+              <li>Built automated technical and product due diligence pipelines for Techstars, grading program applicants across a structured evaluation matrix</li>
             </ul>
             </div>
           </div>
@@ -329,16 +329,16 @@ export default function ResumePage() {
             <div className="md:col-span-7 max-w-[75ch]">
             <p className="text-lg leading-snug mb-4">
               Fractional CTO/CPO and technical advisor for early-stage startups. {yearsArus} years of engineering, product, and
-              leadership experience distilled into high-impact advisory — a few hours a month, async-first, no chaos.
+              leadership experience distilled into high-impact advisory: a few hours a month, async-first, no chaos.
             </p>
             <ul className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
               <li>LLM strategy and implementation (RAG, agents, prompt engineering, model selection)</li>
               <li>ML pipeline architecture, MLOps, and model deployment guidance</li>
-              <li>AI product discovery — helping founders identify where AI creates real value vs. hype</li>
+              <li>AI product discovery: helping founders identify where AI creates real value vs. hype</li>
               <li>Architecture reviews, code reviews, technology selection, and cloud infrastructure design</li>
               <li>Product-market fit validation, roadmap development, and fundraising support</li>
-              <li>Technical hiring — sourcing, assessment, and onboarding for engineering and ML roles</li>
-              <li>Founder sanity checks — the honest, low-ego perspective on what to build, what to skip, and what to fix</li>
+              <li>Technical hiring: sourcing, assessment, and onboarding for engineering and ML roles</li>
+              <li>Founder sanity checks: the honest, low-ego perspective on what to build, what to skip, and what to fix</li>
             </ul>
             </div>
           </div>
@@ -347,7 +347,7 @@ export default function ResumePage() {
           <div id="exp-liberty" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
             <div className="md:col-span-3">
               <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Technical Product Manager</h3>
-              <p className="font-mono text-[13px] leading-relaxed mt-2">Project Liberty — Frequency Protocol<br />Nov 2022 – Nov 2025<br />Remote</p>
+              <p className="font-mono text-[13px] leading-relaxed mt-2">Project Liberty / Frequency Protocol<br />Nov 2022 – Nov 2025<br />Remote</p>
             </div>
             <div className="md:col-span-7 max-w-[75ch]">
             <p className="text-lg leading-snug mb-4">
@@ -355,9 +355,9 @@ export default function ResumePage() {
               and AI/ML initiatives focused on data sovereignty, LLM context portability, and privacy-preserving infrastructure.
             </p>
             <ul className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
-              <li>Led development of an open-source system for storing LLM conversation contexts on the Frequency blockchain — enabling portable, vendor-agnostic AI interactions without vendor lock-in</li>
-              <li>Designed B2B user-approved LLM context sharing framework — a consent-based data marketplace on decentralized infrastructure</li>
-              <li>Directed development of Rust-based PII security nodes — daemon processes giving users real-time control over leaked data being passed to data brokers</li>
+              <li>Led development of an open-source system for storing LLM conversation contexts on the Frequency blockchain, enabling portable, vendor-agnostic AI interactions without vendor lock-in</li>
+              <li>Designed B2B user-approved LLM context sharing framework: a consent-based data marketplace on decentralized infrastructure</li>
+              <li>Directed development of Rust-based PII security nodes: daemon processes giving users real-time control over leaked data being passed to data brokers</li>
               <li>Directed 11-person distributed team across 4 time zones building a Rust-based decentralized social protocol</li>
               <li>Achieved 100% on-time delivery across 8 consecutive quarters, shipping 4 major protocol releases</li>
               <li>Reduced mean time to recovery (MTTR) by 60% through Grafana/Prometheus observability framework</li>
@@ -375,13 +375,13 @@ export default function ResumePage() {
             <div className="md:col-span-7 max-w-[75ch]">
             <p className="text-lg leading-snug mb-4">
               Technical Product Owner & MLOps Lead for enterprise AI platform serving agricultural customers. Led the full
-              AI/ML product portfolio — from computer vision pipelines to LLM-powered copilots — across the entire greenhouse operations stack.
+              AI/ML product portfolio, from computer vision pipelines to LLM-powered copilots, across the entire greenhouse operations stack.
             </p>
             <ul className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
-              <li>Built custom OpenCV + PyTorch object detection pipeline for spectral imaging cameras analyzing plant health in real time — detecting mold, disease, and measuring transpiration rates</li>
-              <li>Shipped the first agentic AI assistant in AgTech — a full year ahead of any competitor — designed prompts, optimized for accuracy, reduced hallucinations</li>
-              <li>Reduced support costs 70% by building LLM-powered automation (GPT-4, Langchain) — end-to-end from prompt engineering through deployment and monitoring</li>
-              <li>Architected a RAG system ingesting 2,000+ academic studies on plant health and botany — deployed as a daily copilot for greenhouse growers via Azure GPT</li>
+              <li>Built custom OpenCV + PyTorch object detection pipeline for spectral imaging cameras analyzing plant health in real time, detecting mold, disease, and measuring transpiration rates</li>
+              <li>Shipped the first agentic AI assistant in AgTech, a full year ahead of any competitor: designed prompts, optimized for accuracy, reduced hallucinations</li>
+              <li>Reduced support costs 70% by building LLM-powered automation (GPT-4, Langchain), end to end from prompt engineering through deployment and monitoring</li>
+              <li>Architected a RAG system ingesting 2,000+ academic studies on plant health and botany, deployed as a daily copilot for greenhouse growers via Azure GPT</li>
               <li>Designed Langchain agents (OSS + closed LLMs + NLTK) converting natural language into cross-domain database queries for greenhouse operations</li>
               <li>Built predictive models + digital twins integrated with PRIVA environmental controls and CFD models for real-time greenhouse optimization</li>
               <li>Improved ML model performance by 30% through pipeline optimization, training iteration, and model tuning</li>
@@ -399,7 +399,7 @@ export default function ResumePage() {
             </div>
             <div className="md:col-span-7 max-w-[75ch]">
             <p className="text-lg leading-snug mb-4">
-              Led engineering for an NFT marketplace platform built on the Flow blockchain — from smart contracts to consumer-facing product.
+              Led engineering for an NFT marketplace platform built on the Flow blockchain, from smart contracts to consumer-facing product.
             </p>
             <ul className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
               <li>Managed distributed team of 18 engineers across 4 time zones</li>
@@ -420,7 +420,7 @@ export default function ResumePage() {
             <div className="md:col-span-7 max-w-[75ch]">
             <p className="text-lg leading-snug mb-4">
               CTO for an FMLA leave management platform navigating one of the most complex compliance landscapes
-              in HR tech — HIPAA, insurance provider integrations, payroll systems, internal HR workflows, and federal government reporting.
+              in HR tech: HIPAA, insurance provider integrations, payroll systems, internal HR workflows, and federal government reporting.
             </p>
             <ul className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
               <li>Led team of 7 engineers; owned technical roadmap and architecture decisions</li>
@@ -439,14 +439,14 @@ export default function ResumePage() {
             </div>
             <div className="md:col-span-7 max-w-[75ch]">
             <p className="text-lg leading-snug mb-4">
-              One of the earliest decentralized exchanges (DEX) on Ethereum — an open order book relayer built on the 0x protocol.
+              One of the earliest decentralized exchanges (DEX) on Ethereum: an open order book relayer built on the 0x protocol.
               Wallet-to-wallet, non-custodial trading with no accounts, no deposits, no trading limits.
             </p>
             <ul className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
               <li>Grew from IC to VP, managing 15 direct reports building decentralized trading infrastructure</li>
-              <li>Shipped 4 technical strategies aligned with SEC compliance requirements — navigating novel regulatory territory for tokenized asset trading</li>
+              <li>Shipped 4 technical strategies aligned with SEC compliance requirements, navigating novel regulatory territory for tokenized asset trading</li>
               <li>Built the engineering architecture for 0x protocol integration, smart DEX routing, multi-liquidity source aggregation (Uniswap, Kyber, Curve), and margin trading via dYdX</li>
-              <li>Collaborated with SEC on compliance frameworks for decentralized asset trading — one of the first teams to operate a DEX within a regulatory compliance model</li>
+              <li>Collaborated with SEC on compliance frameworks for decentralized asset trading, one of the first teams to operate a DEX within a regulatory compliance model</li>
             </ul>
             <p className="mt-3 font-mono text-[12px] text-ink/70">Node.js, TypeScript, GraphQL, Vue.js, React, Python, Golang, Ethereum, 0x Protocol, Hyperledger, AWS, GCP</p>
             </div>
@@ -460,7 +460,7 @@ export default function ResumePage() {
             </div>
             <div className="md:col-span-7 max-w-[75ch]">
             <p className="text-lg leading-snug mb-4">
-              CTO for a property management SaaS platform for independent landlords — now serving 900K+ landlords nationwide.
+              CTO for a property management SaaS platform for independent landlords, now serving 900K+ landlords nationwide.
               Full rental lifecycle: listing syndication (28+ sites), tenant screening (TransUnion), online applications,
               lease generation, rent collection, and maintenance management.
             </p>
@@ -481,7 +481,7 @@ export default function ResumePage() {
             </div>
             <div className="md:col-span-7 max-w-[75ch]">
             <p className="text-lg leading-snug mb-4">
-              Director of R&D for a sales enablement and LMS SaaS platform — helping enterprise sales teams shorten ramp
+              Director of R&D for a sales enablement and LMS SaaS platform, helping enterprise sales teams shorten ramp
               times and boost quota attainment through video-based practice, coaching, and certification workflows.
             </p>
             <ul className="space-y-2 text-[17px] leading-snug list-disc pl-5 marker:text-ink">
@@ -548,8 +548,8 @@ export default function ResumePage() {
 
         <p className="text-xl md:text-2xl leading-snug tracking-[-0.01em] mb-10 max-w-[60ch]">
               <a href="https://impact.arus.io" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">arus impact</a>
-              <span> — </span>
-              AI/ML infrastructure for nonprofits doing real impact work. Data pipelines, ML tools, and integration middleware — scoped for mission, not margin. 501(c)(3) focused, pro bono.
+              <span>: </span>
+              AI/ML infrastructure for nonprofits doing real impact work. Data pipelines, ML tools, and integration middleware, scoped for mission, not margin. 501(c)(3) focused, pro bono.
         </p>
         <div className="grid md:grid-cols-2 gap-x-12 gap-y-12">
           <div>
@@ -557,28 +557,28 @@ export default function ResumePage() {
             <h3 className="label border-t border-ink pt-2 mb-4">Featured Projects</h3>
             <ul className="space-y-3 text-[17px] leading-snug">
               <li>
-                <a href="https://impact.arus.io/projects/bellingcat" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">Bellingcat — OSINT Investigation Infrastructure</a>
-                <span> — </span>
+                <a href="https://impact.arus.io/projects/bellingcat" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">Bellingcat: OSINT Investigation Infrastructure</a>
+                <span>. </span>
                 Entity resolution, computer vision geolocation, and multilingual monitoring pipelines for open-source investigations supporting human rights accountability
               </li>
               <li>
-                <a href="https://impact.arus.io/projects/reporters-without-borders" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">Reporters Without Borders — Press Freedom Intelligence</a>
-                <span> — </span>
+                <a href="https://impact.arus.io/projects/reporters-without-borders" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">Reporters Without Borders: Press Freedom Intelligence</a>
+                <span>. </span>
                 Automated violation monitoring, Press Freedom Index pipeline acceleration, and Journalism Trust Initiative (JTI) certification tooling
               </li>
               <li>
-                <a href="https://impact.arus.io/projects/cyberpeace-institute" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">CyberPeace Institute — Cybersecurity Intelligence</a>
-                <span> — </span>
+                <a href="https://impact.arus.io/projects/cyberpeace-institute" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">CyberPeace Institute: Cybersecurity Intelligence</a>
+                <span>. </span>
                 Scaling threat intelligence, volunteer matching, and cyber-resilience tooling from 240 NGOs to 10,000
               </li>
               <li>
-                <a href="https://impact.arus.io/projects/data-pop-alliance" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">Data-Pop Alliance — Humanitarian Early Warning</a>
-                <span> — </span>
+                <a href="https://impact.arus.io/projects/data-pop-alliance" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">Data-Pop Alliance: Humanitarian Early Warning</a>
+                <span>. </span>
                 Flood prediction pipelines, geospatial analytics, and humanitarian data infrastructure for climate-vulnerable communities
               </li>
               <li>
-                <a href="https://impact.arus.io/projects/fairplay" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">Fairplay — Children&rsquo;s Tech Accountability</a>
-                <span> — </span>
+                <a href="https://impact.arus.io/projects/fairplay" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">Fairplay: Children&rsquo;s Tech Accountability</a>
+                <span>. </span>
                 Automated dark pattern detection, platform policy monitoring, and COPPA compliance scanning for children&rsquo;s digital rights advocacy
               </li>
             </ul>
@@ -592,22 +592,22 @@ export default function ResumePage() {
             <ul className="space-y-3 text-[17px] leading-snug">
               <li>
                 <a href="https://github.com/p5150j/bureau-of-synthetic-affairs" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">Bureau of Synthetic Affairs</a>
-                <span> — </span>
+                <span>: </span>
                 AI-powered synthetic user research system that intercepts anonymous Reddit confessions, cross-references them with federal government data, and manufactures 19-dimension synthetic personas to validate product ideas
               </li>
               <li>
                 <a href="https://github.com/p5150j/xerox-project" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">The Xerox Project</a>
-                <span> — </span>
-                Expert duplication via LoRA fine-tuning — ingests academic papers, clinical research, and domain expertise, then synthesizes LoRA-weighted personas that learned the field. 94.7% voice match on first subject
+                <span>: </span>
+                Expert duplication via LoRA fine-tuning: ingests academic papers, clinical research, and domain expertise, then synthesizes LoRA-weighted personas that learned the field. 94.7% voice match on first subject
               </li>
               <li>
                 <a href="https://github.com/p5150j/PRD-Executioner" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">PRD Executioner</a>
-                <span> — </span>
-                Multi-agent system that generates 50–300 synthetic user personas, has them brutally review your PRD, and surfaces hidden conflicts through multi-agent debates — all in under 5 minutes
+                <span>: </span>
+                Multi-agent system that generates 50–300 synthetic user personas, has them brutally review your PRD, and surfaces hidden conflicts through multi-agent debates, all in under 5 minutes
               </li>
               <li>
                 <a href="https://github.com/p5150j/Narwal" target="_blank" rel="noopener noreferrer" className="text-ink font-semibold hover:underline">Narwal</a>
-                <span> — </span>
+                <span>: </span>
                 Fully open-source social network built on user sovereignty and transparency, with ML-powered video content labeling and serverless content moderation
               </li>
             </ul>
@@ -623,7 +623,7 @@ export default function ResumePage() {
         <div className="max-w-4xl space-y-3">
           <p className="text-xl leading-snug">
             <strong className="text-ink font-semibold">Metropolitan State University of Denver</strong>
-            <span> — </span>
+            <span>: </span>
             Dual BSA, Technical Communications & Computer Science (2009–2013)
           </p>
           <p className="text-[16px] text-ink/80 leading-snug">
@@ -690,12 +690,12 @@ export default function ResumePage() {
         <ul className="space-y-3 text-[17px] leading-snug max-w-4xl divide-y divide-ink/30 [&>li]:pt-3 [&>li:first-child]:pt-0">
           <li>
             <strong className="text-ink font-semibold">Techstars All Star Mentor</strong>
-            <span> — </span>
+            <span>: </span>
             3 consecutive years (2023, 2024, 2025)
           </li>
           <li>
             <strong className="text-ink font-semibold">Entrepreneur of the Year Award</strong>
-            <span> — </span>
+            <span>: </span>
             Metropolitan State College of Denver (2010)
           </li>
         </ul>
@@ -706,18 +706,18 @@ export default function ResumePage() {
         <ul className="space-y-3 text-[17px] leading-snug max-w-4xl divide-y divide-ink/30 [&>li]:pt-3 [&>li:first-child]:pt-0">
           <li>
             <strong className="text-ink font-semibold">Code for America</strong>
-            <span> — </span>
-            FOCO Chapter (Jun 2016 – Present, {yearsCodeForAmerica}+ years) — Using technology to solve everyday challenges for nonprofits, schools, government, and grassroots organizations in Fort Collins
+            <span>: </span>
+            FOCO Chapter (Jun 2016 – Present, {yearsCodeForAmerica}+ years). Using technology to solve everyday challenges for nonprofits, schools, government, and grassroots organizations in Fort Collins
           </li>
           <li>
             <strong className="text-ink font-semibold">Youth Hackathon Mentor</strong>
-            <span> — </span>
-            Poudre School District (Sep 2016 – Present, {yearsYouthHackathons}+ years) — Mentoring students building apps for mental health, nutrition, and physical activity
+            <span>: </span>
+            Poudre School District (Sep 2016 – Present, {yearsYouthHackathons}+ years). Mentoring students building apps for mental health, nutrition, and physical activity
           </li>
           <li>
             <strong className="text-ink font-semibold">Mentor</strong>
-            <span> — </span>
-            Sox Place (Jan 2008 – Sep 2009) — Drop-in center for homeless youth in Denver; meal prep, GED teaching, one-on-one counseling
+            <span>: </span>
+            Sox Place (Jan 2008 – Sep 2009). Drop-in center for homeless youth in Denver; meal prep, GED teaching, one-on-one counseling
           </li>
         </ul>
       </Section>
@@ -801,7 +801,7 @@ export default function ResumePage() {
               I&rsquo;ve asked for. I would jump at the opportunity to hire Patrick again in a heartbeat.&rdquo;
             </p>
             <footer className="font-mono text-[13px] font-bold">
-              Charisse Bowen, PMP — Vice President, Federal Services
+              Charisse Bowen, PMP, Vice President, Federal Services
             </footer>
           </blockquote>
 
@@ -812,7 +812,7 @@ export default function ResumePage() {
               an ability to think outside the box, working with Patrick is a true privilege.&rdquo;
             </p>
             <footer className="font-mono text-[13px] font-bold">
-              Krystallin Baker, CCMP — Creative Strategist & Brand Storyteller
+              Krystallin Baker, CCMP, Creative Strategist & Brand Storyteller
             </footer>
           </blockquote>
 

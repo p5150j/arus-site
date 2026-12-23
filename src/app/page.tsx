@@ -112,7 +112,7 @@ export default function Home() {
           </li>
           <li className="border-t border-ink pt-3 md:col-span-2 md:grid md:grid-cols-2 md:gap-x-6">
             <strong className="block font-bold text-2xl leading-tight tracking-[-0.02em] mb-2">Drive product & roadmap</strong>
-            <span className="text-[17px] leading-snug block">Technical Product Manager for Frequency Protocol and SpexAI. PMF validation, roadmap development, sprint planning, technical due diligence. I&apos;ve been CPO and TPM — I know how to write user stories engineers don&apos;t hate.</span>
+            <span className="text-[17px] leading-snug block">Technical Product Manager for Frequency Protocol and SpexAI. PMF validation, roadmap development, sprint planning, technical due diligence. I&apos;ve been CPO and TPM, so I know how to write user stories engineers don&apos;t hate.</span>
           </li>
         </ul>
       </Section>
@@ -186,10 +186,10 @@ export default function Home() {
           <p>
             Before all that, I was an intern at Mozilla. Before that, I was tutoring
             GED prep to homeless teenagers at a drop-in center in Denver. I still
-            mentor at youth hackathons — {yearsYouthHackathons} years now.
+            mentor at youth hackathons, {yearsYouthHackathons} years now.
           </p>
           <p>
-            I&apos;m a <a href="https://www.techstars.com/" target="_blank" rel="noopener noreferrer" className="border-b-2 border-ink hover:bg-ink hover:text-yellow transition-colors">Techstars</a> All Star Mentor (three years running). Off the clock I do pro bono AI/ML work for nonprofits at <a href="https://impact.arus.io" target="_blank" rel="noopener noreferrer" className="border-b-2 border-ink hover:bg-ink hover:text-yellow transition-colors">arus impact</a> — Bellingcat, Reporters Without Borders, CyberPeace Institute.
+            I&apos;m a <a href="https://www.techstars.com/" target="_blank" rel="noopener noreferrer" className="border-b-2 border-ink hover:bg-ink hover:text-yellow transition-colors">Techstars</a> All Star Mentor (three years running). Off the clock I do pro bono AI/ML work for nonprofits at <a href="https://impact.arus.io" target="_blank" rel="noopener noreferrer" className="border-b-2 border-ink hover:bg-ink hover:text-yellow transition-colors">arus impact</a>: Bellingcat, Reporters Without Borders, CyberPeace Institute.
           </p>
           <p className="font-mono text-[15px]">
             Fort Collins, Colorado. Working remote, like always.

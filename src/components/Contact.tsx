@@ -13,7 +13,7 @@ export default function Contact({ n = '07' }: ContactProps) {
     <Section id="contact" n={n} label="Work with me">
       <p className="text-xl md:text-2xl leading-snug tracking-[-0.01em] max-w-3xl mb-12">
         Days, I&apos;m CTO at Engage Mobilize / TRACE. Beyond that, I still advise
-        early-stage founders — AI strategy, architecture reviews, technical due diligence, hiring.
+        early-stage founders: AI strategy, architecture reviews, technical due diligence, hiring.
         If you&apos;ve got a hard problem, let&apos;s talk.
       </p>
 

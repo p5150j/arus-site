@@ -86,7 +86,7 @@ const jsonLd = {
       name: 'Patrick Ortell - Technical Advisory',
       provider: { '@id': 'https://arus.io/#person' },
       url: 'https://arus.io',
-      description: 'Technical advisory and AI/ML consulting for startups — strategy, architecture reviews, and technical due diligence.',
+      description: 'Technical advisory and AI/ML consulting for startups: strategy, architecture reviews, and technical due diligence.',
       areaServed: 'Worldwide',
       serviceType: ['Technical Advisory', 'AI/ML Consulting', 'Architecture Review', 'Technical Due Diligence']
     }

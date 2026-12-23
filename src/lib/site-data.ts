@@ -99,10 +99,10 @@ export const recentRoles: Role[] = [
     title: 'AI Infrastructure & Platform Architect (Consultant)',
     dates: 'Nov 2025 – Oct 2026',
     body:
-      'Architected the in-house AI platform for an enterprise insurance-compliance company. LoRA fine-tuning pipelines on open-source foundation models that replicate subject-matter experts across complex policy lines, hybrid GraphRAG over massive corporate repositories, and locally-served models with 100% PII containment — no vendor lock-in, zero external data transmission.',
+      'Architected the in-house AI platform for an enterprise insurance-compliance company. LoRA fine-tuning pipelines on open-source foundation models that replicate subject-matter experts across complex policy lines, hybrid GraphRAG over massive corporate repositories, and locally-served models with 100% PII containment, no vendor lock-in, zero external data transmission.',
   },
   {
-    org: 'Project Liberty — Frequency Protocol',
+    org: 'Project Liberty / Frequency Protocol',
     title: 'Technical Product Manager',
     dates: 'Nov 2022 – Nov 2025',
     body:
@@ -121,6 +121,6 @@ export const recentRoles: Role[] = [
     title: 'All Star Mentor',
     dates: 'Jun 2023 – Present',
     body:
-      'All Star Mentor three years running. Pro bono lead mentor for early-stage AI companies — model evaluation, RAG architectures, technical hiring, SOC2 prep. Built the automated technical and product due diligence pipelines Techstars uses to grade program applicants.',
+      'All Star Mentor three years running. Pro bono lead mentor for early-stage AI companies: model evaluation, RAG architectures, technical hiring, SOC2 prep. Built the automated technical and product due diligence pipelines Techstars uses to grade program applicants.',
   },
 ];
