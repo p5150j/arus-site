@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import CopyButtons from '@/components/CopyButtons';
 import { getPostBySlug, getAllPostSlugs, getAllPosts, formatDate } from '@/lib/posts';
 
 interface PageProps {
@@ -81,6 +82,7 @@ export default async function PostPage({ params }: PageProps) {
           className="md:col-span-7 max-w-[68ch] text-[18px] leading-[1.55]"
           dangerouslySetInnerHTML={{ __html: formatContent(post.content) }}
         />
+        <CopyButtons />
 
         <footer className="md:col-span-12 mt-16 border-t-2 border-ink">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-x-6 pt-4 pb-10">
@@ -136,10 +138,28 @@ function formatContent(content: string): string {
   const codeBlocks: string[] = [];
   content = content.replace(/```(\w+)?\n([\s\S]*?)```/g, (_m, _lang, code) => {
     codeBlocks.push(
-      `<pre class="bg-ink text-yellow p-4 overflow-x-auto my-8 font-mono text-sm leading-relaxed"><code>${escapeHtml(code.replace(/\n$/, ''))}</code></pre>`
+      `<div class="relative my-8"><button type="button" data-copy class="absolute top-0 right-0 w-16 h-16 bg-yellow text-ink border-2 border-ink label flex items-center justify-center hover:bg-ink hover:text-yellow hover:border-yellow transition-colors">Copy</button><pre class="bg-ink text-yellow p-4 pr-20 overflow-x-auto font-mono text-sm leading-relaxed"><code>${escapeHtml(code.replace(/\n$/, ''))}</code></pre></div>`
     );
     return `<!--CODE${codeBlocks.length - 1}-->`;
   });
+
+  // `> ` lines are prompts as typed: consecutive ones stack into one chat thread.
+  // Lifted out like code so bold/italic passes don't touch the raw text.
+  content = content.replace(/((?:^> .*$\n?)+)/gm, (block) => {
+    const lines = block.trim().split('\n').map((l) => l.replace(/^> /, ''));
+    codeBlocks.push(
+      `<div class="my-6 flex flex-col items-start gap-1.5">${lines
+        .map((l) => `<span class="max-w-full bg-ink text-yellow font-mono text-[13px] leading-snug px-3 py-2 break-words">${escapeHtml(l)}</span>`)
+        .join('')}</div>`
+    );
+    return `<!--CODE${codeBlocks.length - 1}-->\n`;
+  });
+
+  // `→ ` lines are the takeaway: the rule a story taught.
+  content = content.replace(
+    /^→ (.*)$/gm,
+    '<p class="my-6 border-l-4 border-ink pl-4 text-xl font-semibold leading-snug tracking-[-0.01em]">$1</p>'
+  );
 
   // Process tables before other transformations
   content = content.replace(
