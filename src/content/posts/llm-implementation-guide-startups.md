@@ -7,7 +7,7 @@ tags: ["llm", "ai", "startups", "implementation"]
 
 Everyone's adding AI to their product. Most are doing it wrong.
 
-I shipped the first agentic AI assistant in AgTech — at least a year before anyone else in the space figured it out. Since then I've helped dozens of startups add LLM features. Here's what actually works.
+I shipped the first agentic AI assistant in AgTech, at least a year before anyone else in the space figured it out. Since then I've helped dozens of startups add LLM features. Here's what actually works.
 
 ## Start with the problem, not the tech
 
@@ -23,10 +23,10 @@ If you can't answer these clearly, you're not ready to build.
 
 Here's how I think about it:
 
-1. **Prompt engineering with GPT-4/Claude** — Start here. Always. You'd be surprised how far this gets you.
-2. **RAG (Retrieval-Augmented Generation)** — When you need your own data in the mix.
-3. **Fine-tuning** — When prompts plateau and you have quality training data.
-4. **Custom models** — Almost never. Unless you're Anthropic, you're not training foundation models.
+1. **Prompt engineering with GPT-4/Claude.** Start here. Always. You'd be surprised how far this gets you.
+2. **RAG (Retrieval-Augmented Generation).** When you need your own data in the mix.
+3. **Fine-tuning.** When prompts plateau and you have quality training data.
+4. **Custom models.** Almost never. Unless you're Anthropic, you're not training foundation models.
 
 90% of startups only need level 1 or 2. I've seen teams burn months on fine-tuning when better prompts would've solved it.
 

@@ -1,6 +1,6 @@
 ---
 title: "What I Look For in Technical Due Diligence"
-description: "I've done diligence for VCs and acquirers. Here's what actually matters — and what's a red flag."
+description: "I've done diligence for VCs and acquirers. Here's what actually matters, and what's a red flag."
 date: "2024-01-01"
 tags: ["due-diligence", "investors", "technical-assessment"]
 ---

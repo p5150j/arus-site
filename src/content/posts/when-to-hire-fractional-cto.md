@@ -21,7 +21,7 @@ I get asked this constantly. Let me save you the back-and-forth.
 
 **You're scaling past 10 engineers.** At that point you need someone dedicated to org building, not just technical decisions.
 
-**Tech is your actual moat.** If you're doing something genuinely novel — not just "we use AI" — you need deep, sustained focus.
+**Tech is your actual moat.** If you're doing something genuinely novel (not just "we use AI"), you need deep, sustained focus.
 
 **You've raised a Series A+.** You have the budget, you have PMF, now you need continuity and ownership.
 

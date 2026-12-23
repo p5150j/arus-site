@@ -5,7 +5,7 @@ date: "2026-09-24"
 tags: ["leadership", "startups", "culture", "founders"]
 ---
 
-Having spent nearly two decades in the startup ecosystem, I’ve seen the same pattern play out across eras, business models, and founder personalities. It always starts the same way: small, almost imperceptible shifts that build until you look around and realize everyone on the team is burning out—yet nobody can seem to leave.
+Having spent nearly two decades in the startup ecosystem, I’ve seen the same pattern play out across eras, business models, and founder personalities. It always starts the same way: small, almost imperceptible shifts that build until you look around and realize everyone on the team is burning out, yet nobody can seem to leave.
 
 In tech, we’ve gotten remarkably good at taking clinical, psychological concepts and giving them inspirational corporate rebranding. We take hyper-vigilance and call it "relentless execution." We take unhealthy boundary erosion and call it "mission alignment." And perhaps most perniciously, we take trauma bonding and call it "startup grit."
 
@@ -21,9 +21,9 @@ In a traditional clinical context, this looks like an abusive partner alternatin
 
 The brain does not distinguish between physical threat and social or financial threat. High-stakes startup environments trigger specific biological responses:
 
-**The Cortisol-Dopamine Rollercoaster:** When a crisis hits—a missed launch, an angry investor, an impromptu 11:00 PM Slack message—your body floods with cortisol and adrenaline. You enter a state of fight-or-flight. When the crisis is suddenly resolved or leadership lavishly praises the team's heroics, your brain receives a surge of dopamine (relief and reward).
+**The Cortisol-Dopamine Rollercoaster:** When a crisis hits (a missed launch, an angry investor, an impromptu 11:00 PM Slack message), your body floods with cortisol and adrenaline. You enter a state of fight-or-flight. When the crisis is suddenly resolved or leadership lavishly praises the team's heroics, your brain receives a surge of dopamine (relief and reward).
 
-**Variable Rewards (The Casino Effect):** Psychologists have long known through B.F. Skinner’s research on operant conditioning that unpredictable rewards are vastly more addicting than predictable ones. If a leader is consistently supportive, you show up and do your job. If a leader is unpredictable—sometimes thrilled, sometimes furious—your brain becomes obsessed with earning the next positive hit.
+**Variable Rewards (The Casino Effect):** Psychologists have long known through B.F. Skinner’s research on operant conditioning that unpredictable rewards are vastly more addicting than predictable ones. If a leader is consistently supportive, you show up and do your job. If a leader is unpredictable, sometimes thrilled and sometimes furious, your brain becomes obsessed with earning the next positive hit.
 
 Startups are the ideal breeding ground for this phenomenon because structural instability is inherent to the model. Add a charismatic leader and high stakes, and the stage is set.
 
@@ -58,7 +58,7 @@ One day, your deck is brilliant and you are hailed as a hero in All-Hands; the n
 
 ### Stage 3: Isolation & Shared Victimhood ("Us vs. The World")
 
-As stress mounts, the culture develops a siege mentality. Anyone outside the core group—investors asking hard questions, former employees who left, or friends offering sanity checks—is framed as a non-believer or "not cut out for this."
+As stress mounts, the culture develops a siege mentality. Anyone outside the core group (investors asking hard questions, former employees who left, friends offering sanity checks) is framed as a non-believer or "not cut out for this."
 
 Inside the company, team members form intense bonds. However, these bonds are often built on shared trauma rather than shared psychological safety. Late-night venting sessions over drinks or in encrypted side-chats feel like deep camaraderie, but they are actually co-regulation in a war zone.
 
@@ -70,7 +70,7 @@ The rationalization takes over: "I’ve sacrificed two years of my life and my h
 
 ## Why We Rationalize It: The "Genius" Myth
 
-Why does the tech ecosystem tolerate—and often glorify—this dynamic?
+Why does the tech ecosystem tolerate, and often glorify, this dynamic?
 
 For decades, business media and venture capital have romanticized the archetype of the "tyrannical founder genius." We tell stories of legendary tech figures who berated employees, demanded impossible hours, and created cultures of fear, attributing their companies' success to those exact behaviors rather than achieving success in spite of them.
 
@@ -92,7 +92,7 @@ If you recognize yourself in this pattern, breaking free requires detangling you
 
 **Name the Mechanism:** Recognize that your attachment to the job is being driven by dopamine drops and cortisol spikes, not loyalty or career progression. Understanding the physiology strips away the romanticism.
 
-**Reframe the Relationship:** A job is a contractual exchange of labor for capital—it is not your family, your religion, or your identity.
+**Reframe the Relationship:** A job is a contractual exchange of labor for capital. It is not your family, your religion, or your identity.
 
 **Test the Boundaries:** Begin restoring standard professional boundaries in small increments. Stop answering non-urgent Slacks after hours. See if the resulting "crisis" is an actual operational emergency or an artificial panic.
 
