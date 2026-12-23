@@ -438,7 +438,7 @@ export default function ResumePage() {
           <div id="exp-radar" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
             <div className="md:col-span-3">
               <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">VP of Engineering</h3>
-              <p className="font-mono text-[13px] leading-relaxed mt-2">Radar Relay<br />Apr 2018 – Jun 2020<br />Promoted from Senior Engineer &rarr; Director &rarr; VP</p>
+              <p className="font-mono text-[13px] leading-relaxed mt-2">Radar Relay<br />Apr 2018 – Jun 2020<br />Promoted from Senior Engineer &rarr; Director &rarr; VP <span className="label ml-1 border-[1.5px] border-ink px-1.5 py-px align-middle">acquired</span></p>
             </div>
             <div className="md:col-span-7 max-w-[75ch]">
             <p className="text-lg leading-snug mb-4">

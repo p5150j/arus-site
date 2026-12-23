@@ -23,7 +23,7 @@ const ROLES: (Data & { id: string; exit?: string })[] = [
   { id: 'earlier', range: 'Before 2015', title: 'Engineer → Product Owner', org: 'Mozilla · Levels Beyond · more', kind: 'role', anchor: 'exp-earlier', exit: '2× EXIT · biemedia, Pegcog' },
   { id: 'ct', range: '2015 – 2016', title: 'Sr Engineer → Dir. R&D', org: 'CommercialTribe', kind: 'role', anchor: 'exp-commercialtribe' },
   { id: 'tt', range: '2016 – 2018', title: 'CTO', org: 'TurboTenant', kind: 'role', anchor: 'exp-turbotenant' },
-  { id: 'radar', range: '2018 – 2020', title: 'Sr Eng → Director → VP', org: 'Radar Relay', kind: 'role', anchor: 'exp-radar' },
+  { id: 'radar', range: '2018 – 2020', title: 'Sr Eng → Director → VP', org: 'Radar Relay', kind: 'role', anchor: 'exp-radar', exit: 'EXIT · acquired' },
   { id: 'tilt', range: '2020 – 2021', title: 'CTO', org: 'TiLT', kind: 'role', anchor: 'exp-tilt' },
   { id: 'choi', range: '2021 – 2022', title: 'VP of Engineering', org: 'Choi Holdings', kind: 'role', anchor: 'exp-choi' },
   { id: 'spex', range: '2022 – 2025', title: 'ML Engineer & Product Owner', org: 'SpexAI GmbH', kind: 'role', anchor: 'exp-spexai', exit: 'EXIT · acquired' },
@@ -131,13 +131,13 @@ function layout(cols: 1 | 4) {
     if (r.exit) {
       const id = `${r.id}-exit`;
       const w = 260;
-      // First node's exit sits above it; the rest drop below their node into the row gap.
-      const ex = cols === 1 ? { x: NODE_W + 20, y: y + (NODE_H - EXIT_H) / 2 } : { x: x + (NODE_W - w) / 2, y: i === 0 ? y - EXIT_H - 30 : y + NODE_H + 24 };
+      // First-row exits sit above their node; the rest drop below it into the row gap.
+      const ex = cols === 1 ? { x: NODE_W + 20, y: y + (NODE_H - EXIT_H) / 2 } : { x: x + (NODE_W - w) / 2, y: row === 0 ? y - EXIT_H - 30 : y + NODE_H + 24 };
       nodes.push({ id, type: 'step', position: ex, data: { title: r.exit, kind: 'exit' }, width: cols === 1 ? 84 : w, height: EXIT_H });
       edges.push(
         cols === 1
           ? edge(r.id, id, Position.Right, Position.Left)
-          : i === 0
+          : row === 0
             ? edge(r.id, id, Position.Top, Position.Bottom)
             : edge(r.id, id, Position.Bottom, Position.Top),
       );
