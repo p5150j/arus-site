@@ -110,3 +110,20 @@ body {
   0% { opacity: 1; }
   50% { opacity: 0; }
 }
+
+/* ─── Career flow (React Flow on /resume) ───
+   Handles exist for edge routing only; nobody connects anything. */
+.career-flow .career-handle {
+  width: 1px;
+  height: 1px;
+  min-width: 0;
+  min-height: 0;
+  border: 0;
+  background: transparent;
+  opacity: 0;
+}
+.career-flow .react-flow__edge-path { stroke-linecap: square; }
+.career-flow .react-flow__edge.animated path { stroke-dasharray: 6 4; animation-duration: 0.8s; }
+.career-now { animation: career-blink 1.1s steps(1) infinite; }
+@keyframes career-blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .career-now { animation: none; } }

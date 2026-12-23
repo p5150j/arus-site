@@ -2,6 +2,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Contact from '@/components/Contact';
 import Section from '@/components/Section';
+import CareerFlow from '@/components/CareerFlow';
 import type { Metadata } from 'next';
 import { yearsArus, yearsCodeForAmerica, yearsShipping, yearsYouthHackathons } from '@/lib/site-data';
 
@@ -245,10 +246,15 @@ export default function ResumePage() {
       {/* Experience */}
       <Section n="03" label="Experience">
 
+        <div className="mb-12 md:mb-16 border-b-2 border-ink pb-10">
+          <p className="label mb-4">The pipeline · oldest to newest · click a node to jump to it</p>
+          <CareerFlow />
+        </div>
+
         <div className="divide-y divide-ink [&>*]:py-10 [&>*:first-child]:pt-0">
 
           {/* Engage Mobilize / TRACE */}
-          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+          <div id="exp-engage" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
             <div className="md:col-span-3">
               <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Chief Technology Officer</h3>
               <p className="font-mono text-[13px] leading-relaxed mt-2">Engage Mobilize / TRACE<br />Nov 2026 – Present<br />Denver, CO (Remote)</p>
@@ -275,7 +281,7 @@ export default function ResumePage() {
           </div>
 
           {/* myCOI / Illumend */}
-          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+          <div id="exp-mycoi" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
             <div className="md:col-span-3">
               <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">AI Infrastructure & Platform Architect (Consultant)</h3>
               <p className="font-mono text-[13px] leading-relaxed mt-2">myCOI / Illumend<br />Nov 2025 – Oct 2026<br />Remote / Hybrid</p>
@@ -296,7 +302,7 @@ export default function ResumePage() {
           </div>
 
           {/* Techstars */}
-          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+          <div id="exp-techstars" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
             <div className="md:col-span-3">
               <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Mentor</h3>
               <p className="font-mono text-[13px] leading-relaxed mt-2">Techstars<br />Jun 2023 – Present<br />Boulder, CO (Part-Time, Hybrid)<br />#GiveFirst</p>
@@ -318,7 +324,7 @@ export default function ResumePage() {
           </div>
 
           {/* arus.io */}
-          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+          <div id="exp-arus" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
             <div className="md:col-span-3">
               <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Founder & Technical Advisor</h3>
               <p className="font-mono text-[13px] leading-relaxed mt-2"><a href="https://arus.io" target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">arus.io</a><br />Feb 2010 – Present<br />Colorado (Remote)</p>
@@ -341,7 +347,7 @@ export default function ResumePage() {
           </div>
 
           {/* Project Liberty */}
-          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+          <div id="exp-liberty" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
             <div className="md:col-span-3">
               <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Technical Product Manager</h3>
               <p className="font-mono text-[13px] leading-relaxed mt-2">Project Liberty — Frequency Protocol<br />Nov 2022 – Nov 2025<br />Remote</p>
@@ -364,7 +370,7 @@ export default function ResumePage() {
           </div>
 
           {/* SpexAI */}
-          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+          <div id="exp-spexai" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
             <div className="md:col-span-3">
               <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Machine Learning Engineer & Product Owner</h3>
               <p className="font-mono text-[13px] leading-relaxed mt-2">SpexAI GmbH<br />Sep 2022 – Mar 2025<br />Remote <span className="label ml-1 border-[1.5px] border-ink px-1.5 py-px align-middle">acquired</span></p>
@@ -389,7 +395,7 @@ export default function ResumePage() {
           </div>
 
           {/* Choi */}
-          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+          <div id="exp-choi" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
             <div className="md:col-span-3">
               <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Vice President of Engineering</h3>
               <p className="font-mono text-[13px] leading-relaxed mt-2">Choi Holdings<br />Sep 2021 – Jun 2022<br />Remote</p>
@@ -409,7 +415,7 @@ export default function ResumePage() {
           </div>
 
           {/* TiLT */}
-          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+          <div id="exp-tilt" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
             <div className="md:col-span-3">
               <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Chief Technology Officer</h3>
               <p className="font-mono text-[13px] leading-relaxed mt-2">TiLT<br />Jun 2020 – Mar 2021</p>
@@ -429,7 +435,7 @@ export default function ResumePage() {
           </div>
 
           {/* Radar */}
-          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+          <div id="exp-radar" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
             <div className="md:col-span-3">
               <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">VP of Engineering</h3>
               <p className="font-mono text-[13px] leading-relaxed mt-2">Radar Relay<br />Apr 2018 – Jun 2020<br />Promoted from Senior Engineer &rarr; Director &rarr; VP</p>
@@ -450,7 +456,7 @@ export default function ResumePage() {
           </div>
 
           {/* TurboTenant */}
-          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+          <div id="exp-turbotenant" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
             <div className="md:col-span-3">
               <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Chief Technology Officer</h3>
               <p className="font-mono text-[13px] leading-relaxed mt-2">TurboTenant<br />Oct 2016 – Apr 2018<br />Fort Collins, CO</p>
@@ -471,7 +477,7 @@ export default function ResumePage() {
           </div>
 
           {/* CommercialTribe */}
-          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
+          <div id="exp-commercialtribe" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-4">
             <div className="md:col-span-3">
               <h3 className="font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Senior Software Engineer &rarr; Director of R&D</h3>
               <p className="font-mono text-[13px] leading-relaxed mt-2">CommercialTribe<br />Apr 2015 – Dec 2016<br />Denver Metropolitan Area</p>
@@ -492,7 +498,7 @@ export default function ResumePage() {
           </div>
 
           {/* Earlier */}
-          <div className="grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-2">
+          <div id="exp-earlier" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-10 gap-x-6 gap-y-2">
             <h3 className="md:col-span-3 font-bold text-2xl md:text-[26px] leading-[1.05] tracking-[-0.02em]">Earlier</h3>
             <p className="md:col-span-7 text-[16px] text-ink/80 leading-snug">
               Software Engineer at Cadence & Cause · Software Developer / Product Owner at Levels Beyond (Reach Engine) · Developer at biemedia <span className="font-mono text-[13px] font-bold">(acquired)</span> · Engineer at Techstars/Pegcog <span className="font-mono text-[13px] font-bold">(acquired)</span> · Intern at Mozilla
