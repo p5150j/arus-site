@@ -1,8 +1,10 @@
 import Link from 'next/link';
+import Raptor from './Raptor';
 
 export default function Footer() {
   return (
     <footer className="bg-yellow text-ink border-t-2 border-ink">
+      <Raptor />
       <div className="mx-auto max-w-site px-5 md:px-10 pt-3 pb-10 flex flex-wrap justify-between gap-x-6 gap-y-2 label">
         <span>&copy; {new Date().getFullYear()} Patrick Ortell</span>
         <div className="flex gap-4">
